@@ -1,0 +1,2530 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 地球拼音·大陆 - Terra Pinyin Mainland Patch
+# 
+# 为地球拼音词库打补丁的中国大陆读音词库。
+# 读音提取自 https://github.com/g0v/moedict-data-csld/blob/master/中華語文大辭典全稿-20160620.csv
+# 
+# 本词表目的并非新增词汇，所以与最新版本的地球拼音 https://github.com/rime/rime-terra-pinyin
+# 词库取交集，得到4468行；然后去除地球拼音词库已经包含的读音，得2499行。
+# 
+# 一、不 等字不变调的处理方法使其也适合用于基于地球拼音的国语罗马字输入方案，
+# 如 https://github.com/fuzy112/rime-romatzyh 。
+# 
+# 根据大陆实际读音有若干修改，详见仓库README。
+# 如果用家发现更多问题欢迎来提 issue。
+# 仓库地址： https://github.com/mksinicus/rime-terra-pinyin-dalu-dict
+#
+# Author:
+#  - mksinicus <marcuszhonggh@foxmail.com>
+# 
+# License: MIT
+# 
+
+---
+name: terra_pinyin.dalu
+version: "2026-12-23"
+sort: by_weight
+use_preset_vocabulary: true
+...
+
+一刀切	yi1 dao1 qie1
+一了心願	yi1 liao3 xin1 yuan4
+一了百了	yi1 liao3 bai3 liao3
+一了百當	yi1 liao3 bai3 dang4
+一干	yi1 gan1
+一下子	yi1 xia4 zi5
+一大早	yi1 da4 zao3
+一夕	yi1 xi1
+一丸泥	yi1 wan2 ni2
+一夫當關	yi1 fu1 dang1 guan1
+一木難支	yi1 mu4 nan2 zhi1
+一不小心	yi1 bu4 xiao3 xin1
+一切	yi1 qie4
+一切從簡	yi1 qie4 cong2 jian3
+一切經音義	yi1 qie4 jing1 yin1 yi4
+一分一毫	yi1 fen1 yi1 hao2
+一分子	yi1 fen4 zi3
+一片	yi1 pian4
+一片石	yi1 pian4 shi2
+一片冰心	yi1 pian4 bing1 xin1
+一片汪洋	yi1 pian4 wang1 yang2
+一本正經	yi1 ben3 zheng4 jing1
+一卡通	yi1 ka3 tong1
+一目十行	yi1 mu4 shi2 hang2
+一目了然	yi1 mu4 liao3 ran2
+一目瞭然	yi1 mu4 liao3 ran2
+一令	yi1 ling3
+一丘之貉	yi1 qiu1 zhi1 he2
+一字長蛇陣	yi1 zi4 chang2 she2 zhen4
+一地	yi1 di4
+一扠	yi1 zha3
+一帆風順	yi1 fan1 feng1 shun4
+一年半載	yi1 nian2 ban4 zai3
+一行	yi1 xing2
+一行	yi1 hang2
+一行人	yi1 xing2 ren2
+一決雌雄	yi1 jue2 ci2 xiong2
+一言一行	yi1 yan2 yi1 xing2
+一言喪邦	yi1 yan2 sang4 bang1
+一言興邦	yi1 yan2 xing1 bang1
+一言難盡	yi1 yan2 nan2 jin4
+一走了之	yi1 zou3 liao3 zhi1
+一技之長	yi1 ji4 zhi1 chang2
+一折	yi1 zhe2
+一把抓	yi1 ba3 zhua1
+一把鑰匙開一把鎖	yi1 ba3 yao4 shi5 kai1 yi1 ba3 suo3
+一步一個腳印	yi1 bu4 yi1 ge5 jiao3 yin4
+一見如故	yi1 jian4 ru2 gu4
+一見傾心	yi1 jian4 qing1 xin1
+一見鍾情	yi1 jian4 zhong1 qing2
+一肚子	yi1 du4 zi5
+一角	yi1 jiao3
+一角	yi1 jue2
+一波三折	yi1 bo1 san1 zhe2
+一抹	yi1 mo3
+一拍即合	yi1 pai1 ji2 he2
+一呼百應	yi1 hu1 bai3 ying4
+一念之差	yi1 nian4 zhi1 cha1
+一念之間	yi1 nian4 zhi1 jian1
+一知半解	yi1 zhi1 ban4 jie3
+一物降一物	yi1 wu4 xiang2 yi1 wu4
+一肩挑	yi1 jian1 tiao1
+一狐之腋	yi1 hu2 zhi1 ye4
+一度	yi1 du4
+一相情願	yi1 xiang1 qing2 yuan4
+一面倒	yi1 mian4 dao3
+一哄而散	yi1 hong1 er2 san4
+一剎那	yi1 cha4 na4
+一竿子插到底	yi1 gan1 zi5 cha1 dao4 di3
+一家子	yi1 jia1 zi5
+一席之地	yi1 xi2 zhi1 di4
+一神教	yi1 shen2 jiao4
+一剗	yi1 chan4
+一馬當先	yi1 ma3 dang1 xian1
+一晃	yi1 huang4
+一晃	yi1 huang3
+一晃眼	yi1 huang3 yan3
+一骨碌	yi1 gu1 lu5
+一針見血	yi1 zhen1 jian4 xie3
+一氣呵成	yi1 qi4 he1 cheng2
+一個	yi1 ge5
+一個巴掌拍不響	yi1 ge5 ba1 zhang5 pai1 bu4 xiang3
+一個勁兒	yi1 ge5 jin4 r5
+一個鼻孔出氣	yi1 ge5 bi2 kong3 chu1 qi4
+一個頭兩個大	yi1 ge5 tou2 liang3 ge5 da4
+一息	yi1 xi2
+一息尚存	yi1 xi1 shang4 cun2
+一般	yi1 ban1
+一般見識	yi1 ban1 jian4 shi5
+一般性	yi1 ban1 xing4
+一脈相承	yi1 mai4 xiang1 cheng2
+一脈相通	yi1 mai4 xiang1 tong1
+一脈相傳	yi1 mai4 xiang1 chuan2
+一展長才	yi1 zhan3 chang2 cai2
+一紙空文	yi1 zhi3 kong1 wen2
+一陣子	yi1 zhen4 zi5
+一宿	yi1 xiu3
+一部分	yi1 bu4 fen5
+一乾二淨	yi1 gan1 er4 jing4
+一探究竟	yi1 tan4 jiu1 jing4
+一掃而光	yi1 sao3 er2 guang1
+一掃而空	yi1 sao3 er2 kong1
+一處	yi1 chu4
+一敗塗地	yi1 bai4 tu2 di4
+一唱一和	yi1 chang4 yi1 he4
+一唱百和	yi1 chang4 bai3 he4
+一得	yi1 de2
+一得之見	yi1 de2 zhi1 jian4
+一得之愚	yi1 de2 zhi1 yu2
+一通	yi1 tong1
+一通	yi1 tong4
+一張一弛	yi1 zhang1 yi1 chi2
+一場空	yi1 chang3 kong1
+一場春夢	yi1 chang3 chun1 meng4
+一朝	yi1 zhao1
+一朝一夕	yi1 zhao1 yi1 xi1
+一朝天子一朝臣	yi1 chao2 tian1 zi3 yi1 chao2 chen2
+一棍子打死	yi1 gun4 zi5 da3 si3
+一筆勾銷	yi1 bi3 gou1 xiao1
+一筆抹殺	yi1 bi3 mo3 sha1
+一無長物	yi1 wu2 chang2 wu4
+一無所長	yi1 wu2 suo3 chang2
+一無所得	yi1 wu2 suo3 de2
+一無是處	yi1 wu2 shi4 chu4
+一程子	yi1 cheng2 zi5
+一發不可收拾	yi1 fa1 bu4 ke3 shou1 shi5
+一溜	yi1 liu4
+一溜煙	yi1 liu4 yan1
+一意孤行	yi1 yi4 gu1 xing2
+一塌糊塗	yi1 ta1 hu2 tu2
+一概而論	yi1 gai4 er2 lun4
+一落	yi1 luo4
+一落千丈	yi1 luo4 qian1 zhang4
+一會	yi1 hui4
+一會兒	yi1 hui4 r5
+一語中的	yi1 yu3 zhong4 di4
+一語破的	yi1 yu3 po4 di4
+一團和氣	yi1 tuan2 he2 qi4
+一網打盡	yi1 wang3 da3 jin4
+一模一樣	yi1 mu2 yi1 yang4
+一髮	yi1 fa4
+一髮千鈞	yi1 fa4 qian1 jun1
+一暴十寒	yi1 pu4 shi2 han2
+一箭之地	yi1 jian4 zhi1 di4
+一輩子	yi1 bei4 zi5
+一盤散沙	yi1 pan2 san3 sha1
+一彈指	yi1 tan2 zhi3
+一線曙光	yi1 xian4 shu3 guang1
+一親芳澤	yi1 qin1 fang1 ze2
+一樹百穫	yi1 shu4 bai3 huo4
+一頭	yi1 tou2
+一頭霧水	yi1 tou2 wu4 shui3
+一擁而上	yi1 yong1 er2 shang4
+一應	yi1 ying1
+一應俱全	yi1 ying1 ju4 quan2
+一舉兩得	yi1 ju3 liang3 de2
+一舉數得	yi1 ju3 shu4 de2
+一點兒	yi1 dian3 r5
+一瞬間	yi1 shun4 jian1
+一錘子買賣	yi1 chui2 zi5 mai3 mai5
+一償宿願	yi1 chang2 su4 yuan4
+一竅不通	yi1 qiao4 bu4 tong1
+一轉眼	yi1 zhuan3 yan3
+一擲千金	yi1 zhi4 qian1 jin1
+一蹴可幾	yi1 cu4 ke3 ji1
+一邊	yi1 bian1
+一鱗半爪	yi1 lin2 ban4 zhao3
+一攬子	yi1 lan3 zi5
+七夕	qi1 xi1
+三夾板	san1 jia1 ban3
+三藩之亂	san1 fan1 zhi1 luan4
+下乘	xia4 cheng2
+下跌	xia4 die1
+下意識	xia4 yi4 shi2
+下頦	xia4 ke1
+上乘	shang4 cheng2
+上梁不正下梁歪	shang4 liang2 bu4 zheng4 xia4 liang2 wai1
+上載	shang4 zai3
+不二價	bu4 er4 jia4
+不大離	bu4 da4 li2
+不切實際	bu4 qie4 shi2 ji4
+不中	bu4 zhong4
+不中用	bu4 zhong1 yong4
+不中意	bu4 zhong4 yi4
+不中聽	bu4 zhong1 ting1
+不正之風	bu4 zheng4 zhi1 feng1
+不正當競爭	bu4 zheng4 dang4 jing4 zheng1
+不甘寂寞	bu4 gan1 ji4 mo4
+不可勝言	bu4 ke3 sheng4 yan2
+不亦樂乎	bu4 yi4 le4 hu1
+不在乎	bu4 zai4 hu5
+不在行	bu4 zai4 hang2
+不至於	bu4 zhi4 yu2
+不自在	bu4 zi4 zai4
+不自量	bu4 zi4 liang4
+不自量力	bu4 zi4 liang4 li4
+不吝賜教	bu4 lin4 ci4 jiao4
+不折不扣	bu4 zhe2 bu4 kou4
+不見	bu4 jian4
+不見天日	bu4 jian4 tian1 ri4
+不見不散	bu4 jian4 bu4 san4
+不見得	bu4 jian4 de2
+不見經傳	bu4 jian4 jing1 zhuan4
+不易之論	bu4 yi4 zhi1 lun4
+不念舊惡	bu4 nian4 jiu4 e4
+不客氣	bu4 ke4 qi4
+不計其數	bu4 ji4 qi2 shu4
+不甚了了	bu4 shen4 liao3 liao3
+不要	bu4 yao4
+不要緊	bu4 yao4 jin3
+不要臉	bu4 yao4 lian3
+不是	bu4 shi4
+不是玩兒的	bu4 shi4 wan2 r5 de5
+不是味兒	bu4 shi4 wei4 r5
+不便	bu4 bian4
+不待	bu4 dai4
+不辱使命	bu4 ru3 shi3 ming4
+不淑	bu4 shu1
+不惜	bu4 xi1
+不敗之地	bu4 bai4 zhi1 di4
+不動聲色	bu4 dong4 sheng1 se4
+不得	bu4 de5
+不務正業	bu4 wu4 zheng4 ye4
+不堪一擊	bu4 kan1 yi1 ji1
+不期而然	bu4 qi1 er2 ran2
+不期而遇	bu4 qi1 er2 yu4
+不期然而然	bu4 qi1 ran2 er2 ran2
+不勝	bu4 sheng4
+不勝	bu4 sheng4
+不勝其煩	bu4 sheng4 qi2 fan2
+不勝枚舉	bu4 sheng4 mei2 ju3
+不勝唏噓	bu4 sheng4 xi1 xu1
+不逮	bu4 dai4
+不當	bu4 dang4
+不落窠臼	bu4 luo4 ke1 jiu4
+不置可否	bu4 zhi4 ke3 fou3
+不會	bu4 hui4
+不對勁	bu4 dui4 jin4
+不稱	bu4 chen4
+不論	bu4 lun4
+不蔓不枝	bu4 man4 bu4 zhi1
+不辨菽麥	bu4 bian4 shu1 mai4
+不識	bu4 shi2
+不識一丁	bu4 shi2 yi1 ding1
+不識之無	bu4 shi2 zhi1 wu2
+不識抬舉	bu4 shi2 tai2 ju3
+不識泰山	bu4 shi2 tai4 shan1
+不識時務	bu4 shi2 shi2 wu4
+不識廬山真面目	bu4 shi2 lu2 shan1 zhen1 mian4 mu4
+不繫舟	bu4 xi4 zhou1
+不露聲色	bu4 lu4 sheng1 se4
+不顧一切	bu4 gu4 yi1 qie4
+不變價格	bu4 bian4 jia4 ge2
+世叔	shi4 shu1
+丘壑	qiu1 he4
+並行不悖	bing4 xing2 bu4 bei4
+丫叉	ya1 cha4
+丫杈	ya1 cha4
+中小企業	zhong1 xiao3 qi3 ye4
+中用	zhong1 yong4
+中行	zhong1 xing2
+中流擊楫	zhong1 liu2 ji1 ji2
+中看	zhong1 kan4
+中秋帖	zhong4 qiu1 tie4
+中期	zhong1 qi1
+中聽	zhong1 ting1
+主從	zhu3 cong2
+主播	zhu3 bo1
+乘人之危	cheng2 ren2 zhi1 wei1
+乘勝追擊	cheng2 sheng4 zhui1 ji1
+九錫	jiu3 xi1
+乾坤一擲	qian2 kun1 yi1 zhi4
+乾紅	gan1 hong2
+乾噦	gan1 yue5
+了不得	liao3 bu5 de2
+了得	liao3 de2
+事跡	shi4 ji4
+事頭	shi4 tou2
+事蹟	shi4 ji4
+五角六張	wu3 jiao3 liu4 zhang1
+五斂子	wu3 lian3 zi3
+人人自危	ren2 ren2 zi4 wei1
+人亡政息	ren2 wang2 zheng4 xi1
+人心惟危	ren2 xin1 wei2 wei1
+人命危淺	ren2 ming4 wei1 qian3
+人跡	ren2 ji4
+人跡罕至	ren2 ji4 han3 zhi4
+人模狗樣	ren2 mu2 gou3 yang4
+今昔	jin1 xi1
+今非昔比	jin1 fei1 xi1 bi3
+介殼蟲	jie4 qiao4 chong2
+以己度人	yi3 ji3 duo2 ren2
+以卵擊石	yi3 luan3 ji1 shi2
+令人髮指	ling4 ren2 fa4 zhi3
+仙人擔	xian1 ren2 dan1
+伐木	fa2 mu4
+伐毛洗髓	fa2 mao2 xi3 sui3
+伐生	fa2 sheng1
+伐善	fa2 shan4
+休養生息	xiu1 yang3 sheng1 xi1
+伏勝	fu2 sheng4
+伏擊	fu2 ji1
+任期	ren4 qi1
+仰人鼻息	yang3 ren2 bi2 xi1
+企及	qi3 ji2
+企求	qi3 qiu2
+企足而待	qi3 zu2 er2 dai4
+企盼	qi3 pan4
+企望	qi3 wang4
+企業	qi3 ye4
+企業化	qi3 ye4 hua4
+企業行銷	qi3 ye4 xing2 xiao1
+企業集團	qi3 ye4 ji2 tuan2
+企業管理	qi3 ye4 guan3 li3
+企圖	qi3 tu2
+企慕	qi3 mu4
+企鵝	qi3 e2
+企禱	qi3 dao3
+何如帖	he2 ru2 tie4
+伽	ga1
+似	shi4
+作	zuo1
+作	zuo1
+作伐	zuo4 fa2
+作料	zuo4 liao4
+作息	zuo4 xi1
+作摩	zuo1 mo2
+作踐	zuo4 jian4
+作興	zuo4 xing5
+作繭自縛	zuo4 jian3 zi4 fu4
+伯仲叔季	bo2 zhong4 shu1 ji4
+伯遠帖	bo2 yuan3 tie4
+低血糖	di1 xue4 tang2
+低血壓	di1 xue4 ya1
+佝僂病	gou1 lou2 bing4
+侍從	shi4 cong2
+佳期	jia1 qi1
+佳績	jia1 ji4
+使不得	shi3 bu4 de5
+供不應求	gong1 bu4 ying4 qiu2
+供狀	gong4 zhuang4
+供養	gong1 yang3
+信口雌黃	xin4 kou3 ci2 huang2
+信手拈來	xin4 shou3 nian1 lai2
+信行	xin4 xing2
+信息	xin4 xi1
+保固期	bao3 gu4 qi1
+侮辱	wu3 ru3
+俞	shu4
+倩	qing4
+借古諷今	jie4 gu3 feng3 jin1
+倒打一耙	dao4 da3 yi1 pa2
+倒轉	dao4 zhuan4
+個案研究	ge4 an4 yan2 jiu1
+修築	xiu1 zhu4
+俾倪	bi3 ni2
+倉儲	cang1 chu3
+停息	ting2 xi1
+停當	ting2 dang5
+偃旗息鼓	yan3 qi2 xi1 gu3
+偉績	wei3 ji4
+偵緝隊	zhen1 ji1 dui4
+側擊	ce4 ji1
+倏忽	shu1 hu1
+倏然	shu1 ran2
+傍午	bang4 wu3
+傍晌	bang4 shang3
+傍晚	bang4 wan3
+傖	chen5
+債臺高築	zhai4 tai2 gao1 zhu4
+傳播媒體	chuan2 bo1 mei2 ti3
+僅	jin4
+傾危	qing1 wei1
+傾筐倒庋	qing1 kuang1 dao4 gui3
+僕從	pu2 cong2
+像模像樣	xiang4 mu2 xiang4 yang4
+儉樸	jian3 pu3
+儘數	jin4 shu4
+優婆塞	you1 po2 sai1
+兀	wu1
+充血	chong1 xue4
+先期	xian1 qi1
+內出血	nei4 chu1 xue4
+內外夾攻	nei4 wai4 jia1 gong1
+內訌	nei4 hong4
+內斂	nei4 lian3
+八字沒一撇	ba1 zi4 mei2 yi1 pie3
+八字沒見一撇	ba1 zi4 mei2 jian4 yi1 pie3
+六親不認	liu4 qin1 bu4 ren4
+公共危險罪	gong1 gong4 wei1 xian3 zui4
+公然侮辱	gong1 ran2 wu3 ru3
+公噸	gong1 dun1
+公營企業	gong1 ying2 qi3 ye4
+共工	gong4 gong1
+共識	gong4 shi2
+冒突	mao4 tu1
+冤家宜解不宜結	yuan1 jia5 yi2 jie3 bu4 yi2 jie2
+冬儲	dong1 chu3
+冰山一角	bing1 shan1 yi1 jiao3
+冰河時期	bing1 he2 shi2 qi1
+冷血	leng3 xue4
+冷血動物	leng3 xue4 dong4 wu4
+冷寂	leng3 ji4
+冷顫	leng3 zhan5
+凌辱	ling2 ru3
+凋萎	diao1 wei3
+凹凸不平	ao1 tu1 bu4 ping2
+出乖露醜	chu1 guai1 lu4 chou3
+出落	chu1 luo5
+出蟄	chu1 zhe2
+出擊	chu1 ji1
+凸版	tu1 ban3
+凸面鏡	tu1 mian4 jing4
+凸透鏡	tu1 tou4 jing4
+凸顯	tu1 xian3
+刀切豆腐	dao1 qie1 dou4 fu5
+分一杯羹	fen1 yi1 bei1 geng1
+分寸	fen1 cun5
+切末	qie4 mo5
+刑期	xing2 qi1
+別	bie4
+別無長物	bie2 wu2 chang2 wu4
+利息	li4 xi1
+刻期	ke4 qi1
+刺溜	ci1 liu1
+刺腦	ci4 nao5
+刺撓	ci4 nao5
+刺蝟	ci4 wei5
+刺癢	ci4 yang5
+到期	dao4 qi1
+刮削	gua1 xue1
+削平	xue1 ping2
+削除	xue1 chu2
+削跡	xue1 ji4
+削奪	xue1 duo2
+削價	xue1 jia4
+削壁	xue5 bi4
+削職	xue5 zhi2
+前夕	qian2 xi1
+前期	qian2 qi1
+剋期	ke4 qi1
+剖心	pou1 xin1
+剖白	pou1 bai2
+剖肝瀝膽	pou1 gan1 li4 dan3
+剖析	pou1 xi1
+剖面	pou1 mian4
+剖面圖	pou1 mian4 tu2
+剖視	pou1 shi4
+剖視圖	pou1 shi4 tu2
+剖開	pou1 kai1
+剖腹	pou1 fu4
+剖腹生產	pou1 fu4 sheng1 chan3
+剖腹藏珠	pou1 fu4 cang2 zhu1
+剖解	pou1 jie3
+副署	fu4 shu3
+剽取	piao1 qu3
+剽悍	piao1 han4
+剽掠	piao1 lve4
+剽襲	piao1 xi2
+剽竊	piao1 qie4
+劃一不二	hua4 yi1 bu4 er4
+劈里啪啦	pi1 li5 pa1 la1
+劈腿	pi3 tui3
+劉禹錫	liu2 yu3 xi1
+加息	jia1 xi1
+功夫片	gong1 fu5 pian4
+功績	gong1 ji4
+劣跡	lie4 ji4
+務期	wu4 qi1
+勞軍	lao2 jun1
+勞師	lao2 shi1
+勞績	lao2 ji4
+勝任	sheng4 ren4
+勝任愉快	sheng4 ren4 yu2 kuai4
+勝跡	sheng4 ji4
+勤則不匱	qin2 ze2 bu4 kui4
+勤能補拙	qin2 neng2 bu3 zhuo1
+北伐	bei3 fa2
+匪穴	fei3 xue2
+匹馬單槍	pi3 ma3 dan1 qiang1
+匿跡	ni4 ji4
+匿跡銷聲	ni4 ji4 xiao1 sheng1
+十惡不赦	shi2 e4 bu4 she4
+千鈞一髮	qian1 jun1 yi1 fa4
+千載一時	qian1 zai3 yi1 shi2
+千慮一得	qian1 lv4 yi1 de2
+半衰期	ban4 shuai1 qi1
+卓識	zhuo2 shi2
+卑怯	bei1 qie4
+南	na1
+南無	na1 mo2
+博識	bo2 shi2
+卡帶	qia3 dai4
+印模	yin4 mu2
+危亡	wei1 wang2
+危及	wei1 ji2
+危在旦夕	wei1 zai4 dan4 xi1
+危言	wei1 yan2
+危言危行	wei1 yan2 wei1 xing2
+危言聳聽	wei1 yan2 song3 ting1
+危坐	wei1 zuo4
+危局	wei1 ju2
+危城	wei1 cheng2
+危殆	wei1 dai4
+危急	wei1 ji2
+危害	wei1 hai4
+危弱	wei1 ruo4
+危樓	wei1 lou2
+危機	wei1 ji1
+危機四伏	wei1 ji1 si4 fu2
+危機意識	wei1 ji1 yi4 shi2
+危篤	wei1 du3
+危險	wei1 xian3
+危險物	wei1 xian3 wu4
+卷曲	juan3 qu1
+卷髮	quan2 fa4
+卸載	xie4 zai3
+去危就安	qu4 wei1 jiu4 an1
+又弱一個	you4 ruo4 yi1 ge5
+叉	cha4
+反戈一擊	fan3 ge1 yi1 ji1
+反諷	fan3 feng3
+反擊	fan3 ji1
+叔父	shu1 fu4
+叔公	shu1 gong1
+叔母	shu1 mu3
+叔祖	shu1 zu3
+叔祖母	shu1 zu3 mu3
+叔孫通	shu1 sun1 tong1
+叔婆	shu1 po2
+叔齊	shu1 qi2
+受辱	shou4 ru3
+口中雌黃	kou3 zhong1 ci2 huang2
+口吃	kou3 chi1
+口拙	kou3 zhuo1
+口腔期	kou3 qiang1 qi1
+口誅筆伐	kou3 zhu1 bi3 fa2
+可惜	ke3 xi1
+古昔	gu3 xi1
+古拙	gu3 zhuo1
+古樸	gu3 pu3
+古蹟	gu3 ji4
+古蹟巡禮	gu3 ji4 xun2 li3
+叨	dao2
+叨咕	dao2 gu5
+只當	zhi3 dang4
+史跡	shi3 ji4
+吉期	ji2 qi1
+同期	tong2 qi1
+吊兒郎當	diao4 er5 lang2 dang1
+吐屬	tu3 shu3
+吁	yu1
+各	ge3
+各個	ge4 ge4
+各個擊破	ge4 ge4 ji1 po4
+名子	ming2 zi3
+名不見經傳	ming2 bu4 jian4 jing1 zhuan4
+名勝古蹟	ming2 sheng4 gu3 ji4
+名實相稱	ming2 shi2 xiang1 chen4
+合擊	he2 ji1
+吝惜	lin4 xi1
+呃	e1
+呃	e5
+告朔	gao4 shuo4
+吸血鬼	xi1 xue4 gui3
+吵	chao1
+吶	ne5
+吱吱喳喳	zhi1 zhi1 cha1 cha1
+含血噴人	han2 xue4 pen1 ren2
+含垢忍辱	han2 gou4 ren3 ru3
+含糊	han2 hu5
+味同嚼蠟	wei4 tong2 jiao2 la4
+咕唧	gu1 ji1
+咕隆	gu1 long1
+咕嚕	gu1 lu1
+呷	ga1
+咄咄	duo1 duo1
+咄咄怪事	duo1 duo1 guai4 shi4
+咄咄逼人	duo1 duo1 bi1 ren2
+咄嗟	duo1 jie1
+呱	gua1
+呱呱	gu1 gu1
+呱呱墜地	gu1 gu1 zhui4 di4
+呱呱墮地	gu1 gu1 duo4 di4
+呶	nu3
+和弄	huo4 nong5
+和尚頭	he2 shang5 tou2
+和煦	he2 xu4
+周而不比	zhou1 er2 bu4 bi3
+咋	zha1
+命在旦夕	ming4 zai4 dan4 xi1
+哎	ai2
+哎	ai3
+哎	ai4
+咪	mie1
+哈	ha4
+哈士蟆	ha4 shi5 ma2
+哈叭狗	ha3 ba5 gou3
+唐突	tang2 tu1
+唷	yao1
+哼	heng4
+哮	xiao4
+哪	ne2
+哪	nai3
+哪吒	ne2 zha1
+唧唧	ji1 ji1
+啪嚓	pa1 cha1
+啃骨頭	ken3 gu3 tou5
+唯識宗	wei2 shi2 zong1
+唯讀儲存器	wei2 du2 chu3 cun2 qi4
+啜	chuai4
+喘息	chuan3 xi1
+喜不自勝	xi3 bu4 zi4 sheng4
+喜不自禁	xi3 bu4 zi4 jin1
+喔	wo1
+喔	wo1
+喇	la2
+喳喳	cha1 cha5
+喳喳	cha1 cha1
+單口相聲	dan1 kou3 xiang4 sheng5
+單挑	dan1 tiao3
+喲	yao5
+啾唧	jiu1 ji1
+嗨	hei1
+嗎	ma2
+嗑	ke1
+嗯	eng2
+嗯	eng3
+嗯	eng4
+嘀	di1
+嘀嗒	di1 da5
+嘔氣	ou3 qi4
+嘆息	tan4 xi1
+嘉南大圳	jia1 nan2 da4 zhen4
+嘎	ga3
+嘟嘟囔囔	du1 du1 nang1 nang5
+嘮扯	lao4 che5
+嘮嗑	lao4 ke1
+嘲諷	chao2 feng3
+嘲諷漫罵	chao2 feng3 man4 ma4
+噸位	dun1 wei4
+器識	qi4 shi2
+噱	xue2
+噯氣	ai3 qi4
+嚷	rang1
+嚼蠟	jiao2 la4
+囊	nang1
+囊括	nang2 kuo4
+四個現代化	si4 ge4 xian4 dai4 hua4
+回跌	hui2 die1
+回擊	hui2 ji1
+圓寂	yuan2 ji4
+土地	tu3 di5
+土堤	tu3 di1
+地中海型貧血	di4 zhong1 hai3 xing2 pin2 xue4
+在所不惜	zai4 suo3 bu4 xi1
+坑蒙	keng1 meng1
+坐騎	zuo4 qi2
+坷	ke1
+垂危	chui2 wei1
+垂簾聽政	chui2 lian2 ting1 zheng4
+埤	pi4
+埤堄	pi4 ni4
+堤防	di1 fang2
+堤岸	di1 an4
+堤壩	di1 ba4
+堡	bu3
+墓穴	mu4 xue2
+壓軸子	ya1 zhou4 zi5
+壞血病	huai4 xue4 bing4
+壯	zhuang1
+夕陽	xi1 yang2
+夕暉	xi1 hui1
+夕照	xi1 zhao4
+外藩	wai4 fan1
+夙昔	su4 xi1
+多行不義必自斃	duo1 xing2 bu4 yi4 bi4 zi4 bi4
+大王	dai4 wang2
+大不了	da4 bu5 liao3
+大少爺	da4 shao4 ye5
+大巧若拙	da4 qiao3 ruo4 zhuo5
+大可不必	da4 ke3 bu4 bi4
+大出血	da4 chu1 xue4
+大叔	da4 shu1
+大姊	da4 zi3
+大姊頭	da4 zi3 tou2
+大突破	da4 tu1 po4
+大氣磅礴	da4 qi4 pang2 bo2
+大乘	da4 cheng2
+大乘佛教	da4 cheng2 fo2 jiao4
+大張撻伐	da4 zhang1 ta4 fa2
+大肆抨擊	da4 si4 peng1 ji1
+大落落	da4 la4 la4
+天秤	tian1 cheng4
+天秤座	tian1 cheng4 zuo4
+天涯若比鄰	tian1 ya2 ruo4 bi3 lin2
+太息	tai4 xi1
+太陽穴	tai4 yang2 xue2
+失血	shi1 xue4
+夾	ga1
+夾七夾八	jia1 qi1 jia1 ba1
+夾生	jia1 sheng1
+夾生飯	jia1 sheng1 fan4
+夾竹桃	jia1 zhu2 tao2
+夾攻	jia1 gong1
+夾克	jia1 ke4
+夾注	jia1 zhu4
+夾注號	jia1 zhu4 hao4
+夾板	jia1 ban3
+夾具	jia1 ju4
+夾剪	jia1 jian3
+夾帶	jia1 dai4
+夾棍	jia1 gun4
+夾道	jia1 dao4
+夾層	jia1 ceng2
+夾層屋	jia1 ceng2 wu1
+夾擊	jia1 ji1
+夾縫	jia1 feng4
+夾雜	jia1 za2
+奉養	feng4 yang3
+奇恥大辱	qi2 chi3 da4 ru3
+奇蹟	qi2 ji4
+奄奄	yan3 yan3
+奄奄一息	yan3 yan3 yi1 xi1
+奔突	ben1 tu1
+奔頭兒	ben4 tou5 r5
+契	xie4
+奪眶而出	duo2 kuang4 er2 chu1
+女大不中留	nv3 da4 bu4 zhong1 liu2
+女性意識	nv3 xing4 yi4 shi2
+奶昔	nai3 xi1
+如出一轍	ru2 chu1 yi1 zhe2
+如期	ru2 qi1
+委靡不振	wei3 mi3 bu4 zhen4
+姑息	gu1 xi1
+姑息養奸	gu1 xi1 yang3 jian1
+姊姊	zi3 zi3
+姣好	jiao1 hao3
+姣美	jiao1 mei3
+婚期	hun1 qi1
+嬤	mo2
+嬤嬤	mo2 mo5
+子息	zi3 xi1
+孔穴	kong3 xue2
+孕期	yun4 qi1
+字跡	zi4 ji4
+字模	zi4 mu2
+孤注一擲	gu1 zhu4 yi1 zhi4
+孤寂	gu1 ji4
+孤雌生殖	gu1 ci2 sheng1 zhi2
+孫叔敖	sun1 shu1 ao2
+孳息	zi1 xi1
+學行	xue2 xing2
+學究	xue2 jiu1
+學期	xue2 qi1
+學識	xue2 shi2
+守拙	shou3 zhuo1
+安內攘外	an1 nei4 rang3 wai4
+安危	an1 wei1
+安息	an1 xi1
+安息日	an1 xi1 ri4
+安期生	an1 qi1 sheng1
+安營紮寨	an1 ying2 zha1 zhai4
+宗藩	zong1 fan1
+定子	ding4 zi3
+定期	ding4 qi1
+定期存款	ding4 qi1 cun2 kuan3
+家	jie5
+寂寂	ji4 ji4
+寂寂無名	ji4 ji4 wu2 ming2
+寂然	ji4 ran2
+寂滅	ji4 mie4
+寂寞	ji4 mo4
+寂寥	ji4 liao2
+寂靜	ji4 jing4
+寒傖	han2 chen5
+寒傖	han2 chen5
+寧折不彎	ning4 zhe2 bu4 wan1
+寧缺勿濫	ning4 que1 wu4 lan4
+寡婦死兒子	gua3 fu5 si3 er2 zi5
+實打實	shi2 da3 shi2
+實彈射擊	shi2 dan4 she4 ji1
+實績	shi2 ji4
+寢苫枕草	qin3 shan1 zhen3 cao3
+寵辱不驚	chong3 ru3 bu4 jing1
+射擊	she4 ji1
+將息	jiang1 xi1
+尊王攘夷	zun1 wang2 rang3 yi2
+尋根究底	xun2 gen1 jiu1 di3
+尋蹤覓跡	xun2 zong1 mi4 ji4
+對口相聲	dui4 kou3 xiang4 sheng5
+小毛頭	xiao3 mao2 tou2
+小叔	xiao3 shu1
+小妮子	xiao3 ni1 zi5
+小乘	xiao3 cheng2
+小道消息	xiao3 dao4 xiao1 xi5
+小廣播	xiao3 guang3 bo1
+小築	xiao3 zhu4
+尾大不掉	wei3 da4 bu4 diao4
+屈戌	qu1 qu5
+屈辱	qu1 ru3
+居安思危	ju1 an1 si1 wei1
+居安慮危	ju1 an1 lv4 wei1
+屆期	jie4 qi1
+屏氣斂息	bing3 qi4 lian3 xi1
+屏跡	bing3 ji4
+屏聲息氣	bing3 sheng1 xi1 qi4
+展期	zhan3 qi1
+展播	zhan3 bo1
+山坳	shan1 ao4
+山姆叔叔	shan1 mu3 shu1 shu5
+山濤	shan1 tao1
+岑寂	cen2 ji4
+岌岌可危	ji2 ji2 ke3 wei1
+崔巍	cui1 wei1
+巍峨	wei1 e2
+巍然	wei1 ran2
+巍然屹立	wei1 ran2 yi4 li4
+巍巍	wei1 wei1
+巖穴	yan2 xue2
+巖居穴處	yan2 ju1 xue2 chu3
+川芎	chuan1 xiong1
+川流不息	chuan1 liu2 bu4 xi1
+巢穴	chao2 xue2
+工期	gong1 qi1
+差不離	cha4 bu5 li2
+巴巴結結	ba1 ba5 jie1 jie1
+巷	hang4
+布褐	bu4 he4
+帆船	fan1 chuan2
+常識	chang2 shi2
+帶菌	dai4 jun1
+平	pian2
+平安帖	ping2 an1 tie4
+平地一聲雷	ping2 di4 yi1 sheng1 lei2
+平息	ping2 xi1
+年息	nian2 xi1
+度長絜大	duo2 chang2 xie2 da4
+度德量力	duo2 de2 liang4 li4
+廣播	guang3 bo1
+廣播電臺	guang3 bo1 dian4 tai2
+廣播網	guang3 bo1 wang3
+廣播劇	guang3 bo1 ju4
+龐眉皓髮	pang2 mei2 hao4 fa4
+延期	yan2 qi1
+延頸企踵	yan2 jing3 qi3 zhong3
+建築	jian4 zhu4
+建築物	jian4 zhu4 wu4
+建築師	jian4 zhu4 shi1
+建築執照	jian4 zhu4 zhi2 zhao4
+弔民伐罪	diao4 min2 fa2 zui4
+弱不好弄	ruo4 bu4 hao4 nong4
+弱不勝衣	ruo4 bu4 sheng4 yi1
+強制保險	qiang2 zhi4 bao3 xian3
+強制處分	qiang2 zhi4 chu3 fen4
+彌撒曲	mi2 sa5 qu3
+形跡	xing2 ji4
+形跡可疑	xing2 ji4 ke3 yi2
+役期	yi4 qi1
+往昔	wang3 xi1
+征伐	zheng1 fa2
+待見	dai4 jian5
+待承	dai4 cheng5
+後期	hou4 qi1
+後會有期	hou4 hui4 you3 qi1
+得來不易	de2 lai2 bu4 yi4
+從兄弟	cong2 xiong1 di4
+從犯	cong2 fan4
+從刑	cong2 xing2
+從容	cong2 rong2
+從容不迫	cong2 rong2 bu4 po4
+從容自若	cong2 rong2 zi4 ruo4
+從容就義	cong2 rong2 jiu4 yi4
+循規蹈矩	xun2 gui1 dao3 ju3
+微處理機	wei1 chu3 li3 ji1
+微處理器	wei1 chu3 li3 qi4
+德行	de2 xing5
+心有靈犀一點通	xin1 you3 ling2 xi1 yi1 dian3 tong1
+心勞日拙	xin1 lao2 ri4 zhuo5
+心跡	xin1 ji4
+心潮澎湃	xin1 chao2 peng2 pai4
+忍辱	ren3 ru3
+忍辱求全	ren3 ru3 qiu2 quan2
+忍辱含垢	ren3 ru3 han2 gou4
+忍辱偷生	ren3 ru3 tou1 sheng1
+怏怏不樂	yang4 yang4 bu4 le4
+怯生生	qie4 sheng1 sheng1
+怯弱	qie4 ruo4
+怯場	qie4 chang3
+怯懦	qie4 nuo4
+怒濤	nu4 tao1
+恥辱	chi3 ru3
+恩賜	en1 ci4
+息心	xi1 xin1
+息肩	xi1 jian1
+息怒	xi1 nu4
+息息相通	xi1 xi1 xiang1 tong1
+息影	xi1 ying3
+悄	qiao1
+悄悄話	qiao1 qiao1 hua4
+惋惜	wan3 xi1
+情不自禁	qing2 bu4 zi4 jin1
+情怯	qing2 qie4
+悵惋	chang4 wan3
+惜力	xi1 li4
+惜玉憐香	xi1 yu4 lian2 xiang1
+惜老憐貧	xi1 lao3 lian2 pin2
+惜別	xi1 bie2
+惜售	xi1 shou4
+惜陰	xi1 yin1
+惜福	xi1 fu2
+惜墨如金	xi1 mo4 ru2 jin1
+悲不自勝	bei1 bu4 zi4 sheng4
+悶悶不樂	men4 men4 bu4 le4
+愣怔	leng4 zheng1
+惺惺相惜	xing1 xing1 xiang1 xi1
+意識	yi4 shi2
+意識形態	yi4 shi2 xing2 tai4
+意識型態	yi4 shi2 xing2 tai4
+慈禧太后	ci2 xi3 tai4 hou4
+感今懷昔	gan3 jin1 huai2 xi1
+愛惜	ai4 xi1
+愛惜羽毛	ai4 xi1 yu3 mao2
+慌	huang5
+慢慢騰騰	man4 man5 teng2 teng2
+慧眼識英雄	hui4 yan3 shi2 ying1 xiong2
+憂患意識	you1 huan4 yi4 shi2
+慰勞	wei4 lao2
+憐香惜玉	lian2 xiang1 xi1 yu4
+憐惜	lian2 xi1
+憐貧惜老	lian2 pin2 xi1 lao3
+應允	ying1 yun3
+應璩	ying1 qu2
+懶得	lan3 de5
+懵然	meng3 ran2
+懾人	she4 ren2
+懾人心魄	she4 ren2 xin1 po4
+懾服	she4 fu2
+戌	qu5
+成績	cheng2 ji4
+戕害	qiang1 hai4
+截擊	jie2 ji1
+戰績	zhan4 ji4
+扁柏	bian3 bai3
+扈從	hu4 cong2
+手不釋卷	shou3 bu4 shi4 juan4
+手無縛雞之力	shou3 wu2 fu4 ji1 zhi1 li4
+手跡	shou3 ji4
+手舞足蹈	shou3 wu3 zu2 dao3
+才識	cai2 shi2
+扎	za1
+扎腳	za1 jiao3
+打成一片	da3 cheng2 yi1 pian4
+打呵欠	da3 he1 qian5
+打啵	da3 bo5
+打游擊	da3 you2 ji1
+打擊	da3 ji1
+打擊樂	da3 ji1 yue4
+扣擊	kou4 ji1
+抗組織胺	kang4 zu3 zhi1 an4
+抗凝血劑	kang4 ning2 xue4 ji4
+技擊	ji4 ji1
+扶危濟困	fu2 wei1 ji4 kun4
+折辱	zhe2 ru3
+投擲	tou2 zhi4
+抑塞	yi4 sai1
+拉	la2
+拉	la3
+拉	la4
+抹	ma1
+抹不開	mo4 bu5 kai1
+抹布	ma1 bu4
+抹臉	ma1 lian3
+披髮左衽	pi1 fa4 zuo3 ren4
+拋擲	pao1 zhi4
+拈輕怕重	nian1 qing1 pa4 zhong4
+拈鬮	nian1 jiu1
+抨擊	peng1 ji1
+拙劣	zhuo1 lie4
+拙見	zhuo1 jian4
+拙政園	zhuo1 zheng4 yuan2
+拙荊	zhuo1 jing1
+拙笨	zhuo1 ben4
+拙著	zhuo1 zhu4
+拙樸	zhuo1 pu3
+拙澀	zhuo1 se4
+抱關擊柝	bao4 guan1 ji1 tuo4
+拆息	chai1 xi1
+按期	an4 qi1
+指不勝屈	zhi3 bu4 sheng4 qu1
+指紋辨識	zhi3 wen2 bian4 shi2
+括括叫	kuo4 kuo4 jiao4
+拳擊	quan2 ji1
+捉摸不定	zhuo1 mo1 bu4 ding4
+挨	ai2
+挨呲	ai2 ci1
+捲髮	juan3 fa4
+捲鋪蓋	juan3 pu1 gai5
+探究	tan4 jiu1
+推究	tui1 jiu1
+採擷	cai3 xie2
+排比	pai2 bi3
+掀風播浪	xian1 feng1 bo1 lang4
+捻熄	nian3 xi1
+揆度	kui2 duo2
+揆情度理	kui2 qing2 duo2 li3
+插播	cha1 bo1
+揣	chuai4
+提	di1
+握髮	wo4 fa4
+握髮吐哺	wo4 fa4 tu3 bu3
+換湯不換藥	huan4 tang1 bu4 huan4 yao4
+揚帆	yang2 fan1
+搪突	tang2 tu1
+搏擊	bo2 ji1
+搜括	sou1 kuo4
+搖曳	yao2 ye4
+搖曳生姿	yao2 ye4 sheng1 zi1
+搖頭嘆息	yao2 tou2 tan4 xi1
+摑	guai1
+摩	ma1
+摩肩擊轂	mo2 jian1 ji1 gu3
+摩頂放踵	mo2 ding3 fang4 zhong3
+摩崖石刻	mo2 ya2 shi2 ke4
+撞擊	zhuang4 ji1
+撈一把	lao1 yi1 ba3
+撮	zuo3
+播出	bo1 chu1
+播弄	bo1 nong4
+播放	bo1 fang4
+播音	bo1 yin1
+播映	bo1 ying4
+播送	bo1 song4
+播報	bo1 bao4
+播散	bo1 san4
+播揚	bo1 yang2
+播發	bo1 fa1
+播種	bo1 zhong4
+播種機	bo1 zhong3 ji1
+播遷	bo1 qian1
+撫今追昔	fu3 jin1 zhui1 xi1
+撫綏	fu3 sui2
+撻伐	ta4 fa2
+擇期	ze2 qi1
+擔擱	dan1 ge5
+擊破	ji1 po4
+擊退	ji1 tui4
+擊敗	ji1 bai4
+擊掌	ji1 zhang3
+擊發	ji1 fa1
+擊鼓申冤	ji1 gu3 shen1 yuan1
+擊楫中流	ji1 ji2 zhong1 liu2
+擊節	ji1 jie2
+擊毀	ji1 hui3
+擊潰	ji1 kui4
+擊賞	ji1 shang3
+擊劍	ji1 jian4
+擊斃	ji1 bi4
+擲地有聲	zhi4 di4 you3 sheng1
+擲瓶	zhi4 ping2
+擲筊	zhi4 jiao3
+擻	sou4
+攀轅臥轍	pan1 yuan2 wo4 zhe2
+攘羊	rang3 yang2
+攘除	rang3 chu2
+攘臂	rang3 bi4
+攔擊	lan2 ji1
+支吾其詞	zhi1 wu2 qi2 ci2
+改期	gai3 qi1
+改轅易轍	gai3 yuan2 yi4 zhe2
+改轍	gai3 zhe2
+攻擊	gong1 ji1
+政績	zheng4 ji4
+救困扶危	jiu4 kun4 fu2 wei1
+教學	jiao1 xue2
+敗血症	bai4 xue4 zheng4
+敗績	bai4 ji4
+散水	san4 shui5
+散落	san3 luo4
+散亂	san3 luan4
+敬而遠之	jing4 er2 yuan3 zhi1
+敲擊	qiao1 ji1
+數不勝數	shu3 bu4 sheng4 shu3
+數理邏輯	shu4 li3 luo2 ji5
+斂足	lian3 zu2
+斂容	lian3 rong2
+文過飾非	wen2 guo4 shi4 fei1
+文飾	wen2 shi4
+文謅謅	wen2 zhou1 zhou1
+斬伐	zhan3 fa2
+新血輪	xin1 xue4 lun2
+新禧	xin1 xi3
+斷髮文身	duan4 fa4 wen2 shen1
+於	yu1
+旁敲側擊	pang2 qiao1 ce4 ji1
+日夕	ri4 xi1
+日行一善	ri4 xing2 yi1 shan4
+日削月朘	ri4 xue1 yue4 juan1
+日期	ri4 qi1
+旦夕	dan4 xi1
+旦夕禍福	dan4 xi1 huo4 fu2
+早期	zao3 qi1
+旱獺	han4 ta3
+昔日	xi1 ri4
+易轍	yi4 zhe2
+春華	chun1 hua2
+春華秋實	chun1 hua2 qiu1 shi2
+星期	xing1 qi1
+時期	shi2 qi1
+晃悠	huang4 you5
+晌午	shang3 wu5
+晚期	wan3 qi1
+景頗族	jing3 po1 zu2
+暑期	shu3 qi1
+暴跌	bao4 die1
+曙光	shu3 guang1
+曙光乍現	shu3 guang1 zha4 xian4
+曙色	shu3 se4
+曙後星孤	shu3 hou4 xing1 gu1
+曲突徙薪	qu1 tu1 xi3 xin1
+曳引機	ye4 yin3 ji1
+曳光彈	ye4 guang1 dan4
+曳尾塗中	ye4 wei3 tu2 zhong1
+曳裾王門	ye4 ju1 wang2 men2
+曳踵	ye4 zhong3
+更上一層樓	geng4 shang4 yi1 ceng2 lou2
+更勝一籌	geng4 sheng4 yi1 chou2
+書空咄咄	shu1 kong1 duo1 duo1
+會子	hui4 zi5
+會子	hui4 zi5
+會期	hui4 qi1
+會稽山	kuai4 ji1 shan1
+月息	yue4 xi1
+有效期	you3 xiao4 qi1
+有氧舞蹈	you3 yang3 wu3 dao3
+有眼不識泰山	you3 yan3 bu4 shi2 tai4 shan1
+有條不紊	you3 tiao2 bu4 wen3
+有期徒刑	you3 qi1 tu2 xing2
+有朝一日	you3 zhao1 yi1 ri4
+有意識	you3 yi4 shi2
+有模有樣	you3 mu2 you3 yang4
+有識	you3 shi2
+有識之士	you3 shi2 zhi1 shi4
+期刊	qi1 kan1
+期末考	qi1 mo4 kao3
+期考	qi1 kao3
+期求	qi1 qiu2
+期服	qi1 fu2
+期盼	qi1 pan4
+期限	qi1 xian4
+期許	qi1 xu3
+期望	qi1 wang4
+期票	qi1 piao4
+期貨	qi1 huo4
+期期艾艾	qi1 qi1 ai4 ai4
+期程	qi1 cheng2
+期滿	qi1 man3
+期頤	qi1 yi2
+朝不慮夕	zhao1 bu4 lv4 xi1
+朝乾夕惕	zhao1 qian2 xi1 ti4
+朝發夕至	zhao1 fa1 xi1 zhi4
+朝榮夕滅	zhao1 rong2 xi1 mie4
+本息	ben3 xi1
+末期	mo4 qi1
+朴	pu3
+朴	po1
+朴刀	po1 dao1
+朱淑真	zhu1 shu1 zhen1
+束手就縛	shu4 shou3 jiu4 fu4
+束髮	shu4 fa4
+束縛	shu4 fu4
+李叔同	li3 shu1 tong2
+杖期	zhang4 qi1
+杉	sha1
+枕石漱流	zhen3 shi2 shu4 liu2
+杳無蹤跡	yao3 wu2 zong1 ji4
+松柏長青	song1 bai3 chang2 qing1
+松濤	song1 tao1
+染髮	ran3 fa4
+枯水期	ku1 shui3 qi1
+枯寂	ku1 ji4
+枯樹生華	ku1 shu4 sheng1 hua2
+柵	shan1
+柚	you2
+查究	cha2 jiu1
+核	hu2
+框架	kuang4 jia4
+框框	kuang4 kuang5
+根究	gen1 jiu1
+桔	xie2
+桀驁不馴	jie2 ao4 bu4 xun4
+棄甲曳兵	qi4 jia3 ye4 bing1
+條條框框	tiao2 tiao2 kuang4 kuang4
+梟騎	xiao1 qi2
+椅	yi1
+棲息	qi1 xi1
+椎心泣血	chui2 xin1 qi4 xue4
+業績	ye4 ji4
+椰子油	ye1 zi5 you2
+椰胡	ye1 hu2
+概括	gai4 kuo4
+概括承受	gai4 kuo4 cheng2 shou4
+榮辱	rong2 ru3
+榮辱與共	rong2 ru3 yu3 gong4
+構築	gou4 zhu4
+槍擊	qiang1 ji1
+模糊理論	mo2 hu5 li3 lun4
+樊於期	fan2 yu2 qi1
+樂山樂水	le4 shan1 le4 shui3
+樂和	le4 he5
+樸拙	pu3 zhuo1
+樸素	pu3 su4
+樸實	pu3 shi2
+樸實無華	pu3 shi2 wu2 hua2
+樸樕	pu3 su4
+樸質	pu3 zhi4
+樸學	pu3 xue2
+橫痃	heng2 xuan2
+檔案夾	dang4 an4 jia1
+檳榔	bing1 lang2
+櫂	di2
+欲壑難填	yu4 he4 nan2 tian2
+欽天監	qin1 tian1 jian1
+欽賜	qin1 ci4
+歙	xi1
+歡聚一堂	huan1 ju4 yi1 tang2
+止血	zhi3 xue4
+止息	zhi3 xi1
+正經八百	zheng4 jing1 ba1 bai3
+正襟危坐	zheng4 jin1 wei1 zuo4
+步伐	bu4 fa2
+歲寒松柏	sui4 han2 song1 bai3
+歸根究柢	gui1 gen1 jiu1 di3
+歸期	gui1 qi1
+死不足惜	si3 bu4 zu2 xi1
+死寂	si3 ji4
+死期	si3 qi1
+死傷相枕	si3 shang1 xiang1 zhen3
+殖	shi5
+殲擊機	jian1 ji1 ji1
+殺人不見血	sha1 ren2 bu4 jian4 xie3
+殺伐	sha1 fa2
+殺菌劑	sha1 jun1 ji4
+毆辱	ou1 ru3
+毆擊	ou1 ji1
+毋寧	wu2 ning4
+比不上	bi3 bu5 shang4
+比比	bi3 bi3
+比比皆是	bi3 bi3 jie1 shi4
+比及	bi3 ji2
+比肩	bi3 jian1
+比肩繼踵	bi3 jian1 ji4 zhong3
+比鄰	bi3 lin2
+比鄰而居	bi3 lin2 er2 ju1
+毛坯	mao2 pi1
+毛細血管	mao2 xi4 xue4 guan3
+毛髮	mao2 fa4
+毫不在意	hao2 bu4 zai4 yi4
+毫髮	hao2 fa4
+毫髮不爽	hao2 fa4 bu4 shuang3
+民營企業	min2 ying2 qi3 ye4
+氣不過	qi4 bu4 guo4
+氣息	qi4 xi1
+氣息奄奄	qi4 xi1 yan3 yan3
+氣勢磅礴	qi4 shi4 pang2 bo2
+氣數	qi4 shu5
+氯化銨	lv4 hua4 an3
+水天一色	shui3 tian1 yi1 se4
+水獺	shui3 ta3
+汗流浹背	han4 liu2 jia1 bei4
+沙	sha4
+沙嗲	sha1 dia3
+沈佺期	shen3 quan2 qi1
+沉寂	chen2 ji4
+沉痾	chen2 ke1
+決一雌雄	jue2 yi1 ci2 xiong2
+決堤	jue2 di1
+決雌雄	jue2 ci2 xiong2
+沖擊	chong1 ji1
+沒世不忘	mo4 shi4 bu4 wang4
+沒身不忘	mo4 shen1 bu4 wang4
+沒齒不忘	mo4 chi3 bu4 wang4
+泥巴	ni2 ba5
+泥古不化	ni4 gu3 bu4 hua4
+河堤	he2 di1
+河隄	he2 di1
+波濤	bo1 tao1
+治績	zhi4 ji4
+泊	po1
+流風遺跡	liu2 feng1 yi2 ji4
+流播	liu2 bo1
+洞穴	dong4 xue2
+洗髮精	xi3 fa4 jing1
+活血	huo2 xue4
+活血化瘀	huo2 xue4 hua4 yu1
+活期	huo2 qi1
+活期存款	huo2 qi1 cun2 kuan3
+派不是	pai4 bu4 shi5
+浪跡	lang4 ji4
+浪跡天涯	lang4 ji4 tian1 ya2
+浪跡江湖	lang4 ji4 jiang1 hu2
+浪跡萍蹤	lang4 ji4 ping2 zong1
+浪濤	lang4 tao1
+消聲匿跡	xiao1 sheng1 ni4 ji4
+海堤	hai3 di1
+海獺	hai3 ta3
+涉危履險	she4 wei1 lv3 xian3
+淳樸	chun2 pu3
+淤血	yu1 xue4
+淋病	lin4 bing4
+淑人	shu1 ren2
+淑女	shu1 nv3
+涸轍之鮒	he2 zhe2 zhi1 fu4
+混夷	hun4 yi2
+淪肌浹髓	lun2 ji1 jia1 sui3
+深究	shen1 jiu1
+深藏不露	shen1 cang2 bu4 lou4
+游擊	you2 ji1
+游擊隊	you2 ji1 dui4
+游擊戰	you2 ji1 zhan4
+減削	jian3 xue1
+湮滅	yan1 mie4
+測度	ce4 duo2
+渾身解數	hun2 shen1 xie4 shu4
+渾俗和光	hun2 su2 he2 guang1
+渾樸	hun2 pu3
+溝壑	gou1 he4
+滅跡	mie4 ji4
+溼氣	shi1 qi4
+溫血動物	wen1 xue4 dong4 wu4
+溫和	wen1 huo5
+溫馴	wen1 xun4
+溫煦	wen1 xu4
+滴血	di1 xue4
+滴答	di1 da5
+滿不在乎	man3 bu4 zai4 hu5
+漱流枕石	shu4 liu2 zhen3 shi2
+漿糊	jiang4 hu5
+潛在危機	qian2 zai4 wei1 ji1
+潛伏期	qian2 fu2 qi1
+潛意識	qian2 yi4 shi2
+潮汐	chao2 xi1
+澎湃	peng2 pai4
+澎濞	peng2 bi4
+潰	hui4
+激光唱片	ji1 guang1 chang4 pian1
+濟困扶危	ji4 kun4 fu2 wei1
+濟弱扶危	ji4 ruo4 fu2 wei1
+濟濟一堂	ji3 ji3 yi1 tang2
+濫伐	lan4 fa2
+瀕危	bin1 wei1
+灌唱片	guan4 chang4 pian1
+火燒火燎	huo3 shao1 huo3 liao3
+炮擊	pao4 ji1
+烊	yang4
+烏	wu4
+焊錫	han4 xi1
+無行	wu2 xing2
+無息貸款	wu2 xi1 dai4 kuan3
+無惡不作	wu2 e4 bu4 zuo4
+無期徒刑	wu2 qi1 tu2 xing2
+無菌	wu2 jun1
+無菌室	wu2 jun1 shi4
+無意識	wu2 yi4 shi2
+無寧	wu2 ning4
+無徵不信	wu2 zheng1 bu4 xin4
+無懈可擊	wu2 xie4 ke3 ji1
+無霜期	wu2 shuang1 qi1
+無聲無息	wu2 sheng1 wu2 xi1
+煙熏火燎	yan1 xun1 huo3 liao3
+煬	yang4
+煦仁孑義	xu4 ren2 jie2 yi4
+熄火	xi1 huo3
+熄滅	xi1 mie4
+熄燈	xi1 deng1
+熟讀	shu2 du2
+熱血	re4 xue4
+熱淚盈眶	re4 lei4 ying2 kuang4
+燙髮	tang4 fa4
+燜燒鍋	men4 shao1 guo1
+版築	ban3 zhu4
+牛皮癬	niu2 pi2 xuan3
+牛頭不對馬嘴	niu2 tou2 bu4 dui4 ma3 zui3
+牽一髮而動全身	qian1 yi1 fa4 er2 dong4 quan2 shen1
+牽累	qian1 lei3
+犁庭掃穴	li2 ting2 sao3 xue2
+犒勞	kao4 lao2
+犯而不校	fan4 er2 bu4 jiao4
+狂跌	kuang2 die1
+狙擊	ju1 ji1
+狗血噴頭	gou3 xue4 pen1 tou2
+猜度	cai1 duo2
+獨當一面	du2 dang1 yi1 mian4
+王叔和	wang2 shu1 he2
+王儲	wang2 chu3
+玷辱	dian4 ru3
+珍惜	zhen1 xi1
+玳瑁	dai4 mao4
+理髮	li3 fa4
+理髮匠	li3 fa4 jiang4
+理髮店	li3 fa4 dian4
+理髮師	li3 fa4 shi1
+理髮師傅	li3 fa4 shi1 fu5
+理髮廳	li3 fa4 ting1
+現期	xian4 qi1
+琢	zuo2
+琿	hui1
+瓜剖豆分	gua1 pou1 dou4 fen1
+生分	sheng1 fen5
+生生不息	sheng1 sheng1 bu4 xi1
+生長期	sheng1 zhang3 qi1
+生息	sheng1 xi1
+產褥期	chan3 ru4 qi1
+用勁	yong4 jin4
+畏怯	wei4 qie4
+畜類	chu4 lei5
+略見一斑	lve4 jian4 yi1 ban1
+略跡原情	lve4 ji4 yuan2 qing2
+略識之無	lve4 shi2 zhi1 wu2
+異軍突起	yi4 jun1 tu1 qi3
+畫供	hua4 gong4
+當仁不讓	dang1 ren2 bu4 rang4
+當頭一棒	dang1 tou2 yi1 bang4
+當斷不斷	dang1 duan4 bu4 duan4
+疇昔	chou2 xi1
+疏不間親	shu1 bu4 jian4 qin1
+疏散	shu1 san3
+疥癬	jie4 xuan3
+疥癬蟲	jie4 xuan3 chong2
+病危	bing4 wei1
+疼惜	teng2 xi1
+痕跡	hen2 ji4
+痛惜	tong4 xi1
+痛擊	tong4 ji1
+瘀血	yu1 xue4
+癬疥	xuan3 jie4
+發怔	fa1 zheng4
+發揚踔厲	fa1 yang1 chuo1 li4
+發揚蹈厲	fa1 yang2 dao3 li4
+發跡	fa1 ji4
+發蒙	fa1 meng1
+白不呲咧	bai2 bu5 ci1 lie1
+白血病	bai2 xue4 bing4
+白血球	bai2 xue4 qiu2
+白堤	bai2 di1
+白髮	bai2 fa4
+白樸	bai2 pu3
+白薇	bai2 wei1
+白蘞	bai2 lian3
+百無一長	bai3 wu2 yi1 chang2
+百聞不如一見	bai3 wen2 bu4 ru2 yi1 jian4
+百讀不厭	bai3 du2 bu4 yan4
+的	di1
+皇儲	huang2 chu3
+皮夾	pi2 jia1
+皮錫瑞	pi2 xi1 rui4
+盛不忘衰	sheng4 bu4 wang4 shuai1
+盛果期	sheng4 guo3 qi1
+盛衰榮辱	sheng4 shuai1 rong2 ru3
+盛極一時	sheng4 ji2 yi1 shi2
+盜伐	dao4 fa2
+目不見睫	mu4 bu4 jian4 jie2
+目不識丁	mu4 bu4 shi2 ding1
+目空一切	mu4 kong1 yi1 qie4
+目擊	mu4 ji1
+目擊者	mu4 ji1 zhe3
+目擊證人	mu4 ji1 zheng4 ren2
+直裰	zhi2 duo1
+直播	zhi2 bo1
+相持不下	xiang1 chi2 bu4 xia4
+眉毛鬍子一把抓	mei2 mao5 hu2 zi5 yi1 ba3 zhua1
+看笑話	kan4 xiao4 hua5
+真人不露相	zhen1 ren2 bu4 lou4 xiang4
+真跡	zhen1 ji4
+眼拙	yan3 zhuo1
+眼眶	yan3 kuang4
+睥	pi4
+瞇縫	mi1 feng5
+瞑	mian2
+瞑眩	mian2 xuan4
+瞬息	shun4 xi1
+瞬息萬變	shun4 xi1 wan4 bian4
+瞿然	qu2 ran2
+知足不辱	zhi1 zu2 bu4 ru3
+知雄守雌	zhi1 xiong2 shou3 ci2
+知識分子	zhi1 shi5 fen4 zi3
+知識經濟	zhi1 shi5 jing1 ji4
+短期	duan3 qi1
+短髮	duan3 fa4
+矯情	jiao2 qing5
+石油危機	shi2 you2 wei1 ji1
+矽谷	xi1 gu3
+矽酸鹽	xi1 suan1 yan2
+矽鋼	xi1 gang1
+矽藻	xi1 zao3
+研究	yan2 jiu1
+研究生	yan2 jiu1 sheng1
+研究所	yan2 jiu1 suo3
+研究室	yan2 jiu1 shi4
+研究員	yan2 jiu1 yuan2
+研究院	yan2 jiu1 yuan4
+砍伐	kan3 fa2
+硬骨頭	ying4 gu3 tou5
+碰一鼻子灰	peng4 yi1 bi2 zi5 hui1
+碌	liu4
+磅	pang2
+磨不開	mo4 bu5 kai1
+磺胺劑	huang2 an4 ji4
+社會意識	she4 hui4 yi4 shi2
+神	shen1
+禁不起	jin1 bu5 qi3
+萬籟俱寂	wan4 lai4 ju4 ji4
+私淑	si1 shu1
+秀逗	xiu4 dou4
+秀髮	xiu4 fa4
+禿髮	tu1 fa4
+秋播	qiu1 bo1
+秦叔寶	qin2 shu1 bao3
+稍	shao4
+稚拙	zhi4 zhuo1
+種子球員	zhong3 zi5 qiu2 yuan2
+種子隊	zhong3 zi5 dui4
+稱身	chen4 shen1
+稱體裁衣	chen4 ti3 cai2 yi1
+積儲	ji1 chu3
+穢跡	hui4 ji4
+穩紮穩打	wen3 zha1 wen3 da3
+穴見	xue2 jian4
+穴居	xue2 ju1
+穴居野處	xue2 ju1 ye3 chu3
+究查	jiu1 cha2
+究竟	jiu1 jing4
+究問	jiu1 wen4
+究詰	jiu1 jie2
+空中少爺	kong1 zhong1 shao4 ye5
+空穴	kong1 xue2
+空窗期	kong1 chuang1 qi1
+空無一人	kong1 wu2 yi1 ren2
+空當	kong4 dang1
+空當子	kong4 dang1 zi5
+空檔	kong4 dang4
+穹隆	qiong2 long2
+穹蒼	qiong2 cang1
+穹窿	qiong2 long2
+穹廬	qiong2 lu2
+穿一條褲子	chuan1 yi1 tiao2 ku4 zi5
+突兀	tu1 wu4
+突出	tu1 chu1
+突如其來	tu1 ru2 qi2 lai2
+突突	tu1 tu1
+突突噥噥	tu1 tu5 nong2 nong2
+突突囔囔	tu1 tu5 nang1 nang5
+突飛猛進	tu1 fei1 meng3 jin4
+突起	tu1 qi3
+突破	tu1 po4
+突破口	tu1 po4 kou3
+突厥	tu1 jue2
+突圍	tu1 wei2
+突進	tu1 jin4
+突然	tu1 ran2
+突發	tu1 fa1
+突發奇想	tu1 fa1 qi2 xiang3
+突擊	tu1 ji1
+突襲	tu1 xi2
+突變	tu1 bian4
+突顯	tu1 xian3
+窈窕淑女	yao3 tiao3 shu1 nv3
+窒息	zhi4 xi1
+窟穴	ku1 xue2
+窮根究底	qiong2 gen1 jiu1 di3
+童顏鶴髮	tong2 yan2 he4 fa4
+端量	duan1 liang5
+笑容可掬	xiao4 rong2 ke3 ju1
+笨口拙舌	ben4 kou3 zhuo1 she2
+笨拙	ben4 zhuo1
+笨嘴拙腮	ben4 zui3 zhuo1 sai1
+第五縱隊	di4 wu3 zong4 dui4
+筆跡	bi3 ji4
+節	jie1
+節子	jie1 zi5
+節骨眼	jie1 gu5 yan3
+管叔	guan3 shu1
+築室反耕	zhu4 shi4 fan3 geng1
+築室道謀	zhu4 shi4 dao4 mou2
+築巢	zhu4 chao2
+築堤	zhu4 di1
+築路	zhu4 lu4
+簞食壺漿	dan1 shi2 hu2 jiang1
+簞食瓢飲	dan1 shi2 piao2 yin3
+簡括	jian3 kuo4
+簡樸	jian3 pu3
+簸箕	bo4 ji5
+簽署	qian1 shu3
+籃框	lan2 kuang4
+籠	long3
+粥粥	zhou1 zhou1
+粳米	jing1 mi3
+粳稻	jing1 dao4
+糊	hu1
+糊塗帳	hu2 tu5 zhang4
+紅血球	hong2 xue4 qiu2
+紅血球生成素	hong2 xue4 qiu2 sheng1 cheng2 su4
+紅模子	hong2 mu2 zi5
+紀	ji3
+約期	yue1 qi1
+紊亂	wen3 luan4
+純樸	chun2 pu3
+統括	tong3 kuo4
+紮	zha1
+紮腳	za1 jiao3
+紮實	zha1 shi5
+細行	xi4 xing2
+組胺	zu3 an4
+組織胺	zu3 zhi1 an4
+累	lei2
+終究	zhong1 jiu1
+終養	zhong1 yang3
+結果	jie1 guo3
+結核菌	jie2 he2 jun1
+結髮夫妻	jie2 fa4 fu1 qi1
+結駟連騎	jie2 si4 lian2 qi2
+絕跡	jue2 ji4
+紫薇	zi3 wei1
+絮聒	xu4 guo1
+絮絮聒聒	xu4 xu4 guo1 guo1
+經穴	jing1 xue2
+經血	jing1 xue4
+經期	jing1 qi1
+經濟危機	jing1 ji4 wei1 ji1
+綁紮	bang3 za1
+綁縛	bang3 fu4
+綏服	sui2 fu2
+綏靖	sui2 jing4
+綏靖主義	sui2 jing4 zhu3 yi4
+綜合	zong1 he2
+綜合所得稅	zong1 he2 suo3 de2 shui4
+綜合藝術	zong1 he2 yi4 shu4
+綜述	zong1 shu4
+綜括	zong1 kuo4
+綜理	zong1 li3
+綜藝團	zong1 yi4 tuan2
+綜觀	zong1 guan1
+綽	chuo5
+緝毒	ji1 du2
+緩期	huan3 qi1
+縛雞之力	fu4 ji1 zhi1 li4
+縮	su4
+績效	ji4 xiao4
+績優	ji4 you1
+績優股	ji4 you1 gu3
+總括	zong3 kuo4
+縱切面	zong4 qie1 mian4
+縱坐標	zong4 zuo4 biao1
+縱波	zong4 bo1
+縱剖面	zong4 pou1 mian4
+縱深	zong4 shen1
+縱貫	zong4 guan4
+縱隊	zong4 dui4
+縱橫捭闔	zong4 heng2 bai3 he2
+縱斷面	zong4 duan4 mian4
+署名	shu3 ming2
+署理	shu3 li3
+美不勝收	mei3 bu4 sheng4 shou1
+美髮	mei3 fa4
+美噸	mei3 dun1
+羞怯	xiu1 qie4
+羞辱	xiu1 ru3
+翕	xi1
+老人家	lao3 ren2 jia5
+老虎頭上拍蒼蠅	lao3 hu3 tou2 shang5 pai1 cang1 ying5
+老和尚撞鐘	lao3 he2 shang5 zhuang4 zhong1
+老相識	lao3 xiang1 shi2
+老馬識途	lao3 ma3 shi2 tu2
+老骨頭	lao3 gu3 tou5
+老淚縱橫	lao3 lei4 zong4 heng2
+老鴰	lao3 gua1
+考期	kao3 qi1
+考績	kao3 ji4
+耳摑子	er3 guai1 zi5
+耶律阿保機	ye1 lv4 a1 bao3 ji1
+聲名遠播	sheng1 ming2 yuan3 bo1
+聲東擊西	sheng1 dong1 ji1 xi1
+聲息	sheng1 xi1
+聯播	lian2 bo1
+聽之任之	ting1 zhi1 ren4 zhi1
+聽天由命	ting1 tian1 you2 ming4
+聽任	ting1 ren4
+聽其自然	ting1 qi2 zi4 ran2
+聽命	ting1 ming4
+聽政	ting1 zheng4
+聽便	ting1 bian4
+聽憑	ting1 ping2
+肉燥	rou4 zao4
+肋	le1
+肋骨	lei4 gu3
+肋膜	lei4 mo2
+肋膜炎	lei4 mo2 yan2
+肌肉萎縮症	ji1 rou4 wei3 suo1 zheng4
+肖	xiao1
+育	yao1
+肥水不落外人田	fei2 shui3 bu4 luo4 wai4 ren2 tian2
+股息	gu3 xi1
+肩摩轂擊	jian1 mo2 gu3 ji1
+背水一戰	bei4 shui3 yi1 zhan4
+背包袱	bei1 bao1 fu5
+胡謅	hu2 zhou1
+胎髮	tai1 fa4
+脅息	xie2 xi1
+胳	ga1
+胳肢	ge1 zhi5
+能源危機	neng2 yuan2 wei1 ji1
+脫期	tuo1 qi1
+脫髮	tuo1 fa4
+腥風血雨	xing1 feng1 xue4 yu3
+腳鐐	jiao3 liao4
+腳癬	jiao3 xuan3
+腺嘌呤	xian4 piao4 ling2
+腦出血	nao3 chu1 xue4
+腦血管栓塞	nao3 xue4 guan3 shuan1 se4
+腦貧血	nao3 pin2 xue4
+臆度	yi4 duo2
+臂	bei5
+膽怯	dan3 qie4
+膽識	dan3 shi2
+臨危	lin2 wei1
+臨危不亂	lin2 wei1 bu4 luan4
+臨危不懼	lin2 wei1 bu4 ju4
+臨危自計	lin2 wei1 zi4 ji4
+臨危受命	lin2 wei1 shou4 ming4
+臨危授命	lin2 wei1 shou4 ming4
+臨難不避	lin2 nan4 bu4 bi4
+自不待言	zi4 bu4 dai4 yan2
+自不量力	zi4 bu4 liang4 li4
+自供狀	zi4 gong4 zhuang4
+自戕	zi4 qiang1
+至行	zhi4 xing2
+舉不勝舉	ju3 bu4 sheng4 ju3
+舞蹈	wu3 dao3
+舞蹈症	wu3 dao3 zheng4
+船帆	chuan2 fan1
+船期	chuan2 qi1
+艱危	jian1 wei1
+芍藥	shao2 yao5
+花不棱登	hua1 bu5 leng1 deng1
+花和尚	hua1 he2 shang5
+花期	hua1 qi1
+花椰菜	hua1 ye1 cai4
+芥	gai4
+苣	qu3
+英噸	ying1 dun1
+苜蓿	mu4 xu5
+茹毛飲血	ru2 mao2 yin3 xue4
+茶褐色	cha2 he4 se4
+荸薺	bi2 qi5
+莠言	you3 yan2
+著	zhao1
+菌桂	jun1 gui4
+菽水承歡	shu1 shui3 cheng2 huan1
+萎謝	wei3 xie4
+萎靡不振	wei3 mi3 bu4 zhen4
+葷素不忌	hun1 su4 bu4 ji4
+落槽	luo4 cao2
+落髮	luo4 fa4
+萱萎北堂	xuan1 wei3 bei3 tang2
+蓄髮	xu4 fa4
+蒙古人種	meng3 gu3 ren2 zhong3
+蒙古大夫	meng3 gu3 dai4 fu5
+蒙藥	meng3 yao4
+蒸餾	zheng1 liu2
+蒼穹	cang1 qiong2
+蔓	wan4
+蔣廷錫	jiang3 ting2 xi1
+蔡叔	cai4 shu1
+薄行	bo2 xing2
+薔薇	qiang2 wei1
+薛濤	xue1 tao1
+藏拙	cang2 zhuo1
+藏鋒斂鍔	cang2 feng1 lian3 e4
+藍點頦	lan2 dian3 ke2
+藩鎮	fan1 zhen4
+藩屬	fan1 shu3
+藩籬	fan1 li2
+蘆	lu3
+虎穴	hu3 xue2
+虎穴龍潭	hu3 xue2 long2 tan2
+處安思危	chu3 an1 si1 wei1
+虛晃一招	xu1 huang3 yi1 zhao1
+虛擲	xu1 zhi4
+虛驚一場	xu1 jing1 yi1 chang2
+虧折	kui1 she2
+蛄	gu3
+蚵	ke4
+蚵仔煎	ke4 zi5 jian1
+蛛絲馬跡	zhu1 si1 ma3 ji4
+蛤蜊	ge2 li5
+蝗蝻	huang2 nan3
+螞蟻啃骨頭	ma3 yi3 ken3 gu3 tou5
+螺旋菌	luo2 xuan2 jun1
+蟯蟲	nao2 chong2
+蟻穴	yi3 xue2
+血量	xue4 liang4
+行	heng2
+行子	hang2 zi3
+行市	hang2 shi5
+行車	hang2 che1
+行跡	xing2 ji4
+衣錦夜行	yi1 jin3 ye4 xing2
+衣錦榮歸	yi1 jin3 rong2 gui1
+衣錦還鄉	yi1 jin3 huan2 xiang1
+初期	chu1 qi1
+被褐懷玉	pi1 he4 huai2 yu4
+被髮纓冠	pi1 fa4 ying1 guan1
+袒裼裸裎	tan3 xi1 luo3 cheng2
+裁度	cai2 duo2
+裁量	cai2 liang4
+裂	lie3
+補血	bu3 xue4
+裝模作樣	zhuang1 mu2 zuo4 yang4
+裡	li5
+褐煤	he4 mei2
+褶裙	zhe3 qun2
+襲擊	xi2 ji1
+要荒	yao4 huang1
+見多識廣	jian4 duo1 shi2 guang3
+見危授命	jian4 wei1 shou4 ming4
+見怪不怪	jian4 guai4 bu4 guai4
+視而不見	shi4 er2 bu4 jian4
+解剖	jie3 pou1
+解數	xie4 shu4
+觸霉頭	chu4 mei2 tou2
+討伐	tao3 fa2
+訊息	xun4 xi1
+託跡	tuo1 ji4
+評書帖	ping2 shu1 tie4
+試播	shi4 bo1
+誠樸	cheng2 pu3
+誤期	wu4 qi1
+說一不二	shuo1 yi1 bu4 er4
+說服	shuo1 fu2
+說服力	shuo1 fu2 li4
+諸葛巾	zhu1 ge3 jin1
+諸葛亮借東風	zhu1 ge3 liang4 jie4 dong1 feng1
+諸葛燈	zhu1 ge3 deng1
+調息	tiao2 xi1
+調養生息	tiao2 yang3 sheng1 xi1
+諍友	zheng4 you3
+諍言	zheng4 yan2
+諍諫	zheng4 jian4
+諫諍	jian4 zheng4
+諷誦	feng3 song4
+諷諫	feng3 jian4
+謎	mei4
+識大體	shi2 da4 ti3
+識文斷字	shi2 wen2 duan4 zi4
+識字	shi2 zi4
+識見	shi2 jian4
+識別	shi2 bie2
+識別證	shi2 bie2 zheng4
+識破	shi2 po4
+識荊	shi2 jing1
+識時通變	shi2 shi2 tong1 bian4
+識時務	shi2 shi2 wu4
+識時達務	shi2 shi2 da2 wu4
+識途老馬	shi2 tu2 lao3 ma3
+識貨	shi2 huo4
+識趣	shi2 qu4
+譏諷	ji1 feng3
+護從	hu4 cong2
+豆剖瓜分	dou4 pou1 gua1 fen1
+豐水期	feng1 shui3 qi1
+豐功偉績	feng1 gong1 wei3 ji4
+豐殺	feng1 sha1
+豕突	shi3 tu1
+貉	hao2
+貓	mao2
+貧血	pin2 xue4
+貯水	zhu4 shui3
+貯存	zhu4 cun2
+貯備	zhu4 bei4
+貯運	zhu4 yun4
+貼息	tie1 xi1
+費思量	fei4 si1 liang5
+賞賜	shang3 ci4
+賞識	shang3 shi2
+賢淑	xian2 shu1
+賜予	ci4 yu3
+賜教	ci4 jiao4
+賜紫	ci4 zi3
+質樸	zhi4 pu3
+赴湯蹈火	fu4 tang1 dao3 huo3
+趁人之危	chen4 ren2 zhi1 wei1
+趕不上	gan3 bu5 shang4
+足跡	zu2 ji4
+足癬	zu2 xuan3
+跑了和尚跑不了廟	pao3 le5 he2 shang5 pao3 bu4 liao3 miao4
+跌打損傷	die1 da3 sun3 shang1
+跌交	die1 jiao1
+跌足	die1 zu2
+跌宕	die1 dang4
+跌破	die1 po4
+跌破眼鏡	die1 po4 yan3 jing4
+跌停板	die1 ting2 ban3
+跌跌撞撞	die1 die1 zhuang4 zhuang4
+跌幅	die1 fu2
+跌跤	die1 jiao1
+跌價	die1 jia4
+跡象	ji4 xiang4
+踏	ta1
+踱方步	duo2 fang1 bu4
+踱步	duo2 bu4
+踱來踱去	duo2 lai2 duo2 qu4
+蹉跌	cuo1 die1
+蹋鞠	ta4 ju1
+蹈海	dao3 hai3
+蹈矩循規	dao3 ju3 xun2 gui1
+蹈規循矩	dao3 gui1 xun2 ju3
+蹈常襲故	dao3 chang2 xi2 gu4
+蹈襲	dao3 xi2
+蹊	qi1
+蹶	jue3
+蹬	deng1
+躅	zhuo2
+躂	da5
+身無長物	shen1 wu2 chang2 wu4
+車騎	che1 qi2
+軌跡	gui3 ji4
+軌轍	gui3 zhe2
+軟骨頭	ruan3 gu3 tou5
+軸	zhou4
+載明	zai3 ming2
+載記	zai3 ji4
+載書	zai3 shu1
+輕車熟路	qing1 che1 shu2 lu4
+輕車簡從	qing1 che1 jian3 cong2
+輕騎	qing1 qi2
+輸血	shu1 xue4
+轂擊肩摩	gu3 ji1 jian1 mo2
+轉	zhuai3
+轉子	zhuan4 zi3
+轉文	zhuai3 wen2
+轉載	zhuan3 zai3
+轉彎子	zhuan4 wan1 zi5
+轍亂旗靡	zhe2 luan4 qi2 mi3
+轍鮒	zhe2 fu4
+轟擊	hong1 ji1
+辨識	bian4 shi2
+辱沒	ru3 mo4
+辱罵	ru3 ma4
+迂拙	yu1 zhuo1
+迎頭痛擊	ying2 tou2 tong4 ji1
+迎擊	ying2 ji1
+近便	jin4 bian5
+近期	jin4 qi1
+近鄉情怯	jin4 xiang1 qing2 qie4
+迫	pai3
+追究	zhui1 jiu1
+追根究柢	zhui1 gen1 jiu1 di3
+追擊	zhui1 ji1
+這	zhei4
+通緝令	tong1 ji1 ling4
+通緝犯	tong1 ji1 fan4
+通濟渠	tong1 ji3 qu2
+通識科目	tong1 shi2 ke1 mu4
+連載	lian2 zai3
+連署	lian2 shu3
+逢	pang2
+週期	zhou1 qi1
+週期性	zhou1 qi1 xing4
+週期表	zhou1 qi1 biao3
+週期律	zhou1 qi1 lv4
+進擊	jin4 ji1
+遂	sui2
+違章建築	wei2 zhang1 jian4 zhu4
+遇人不淑	yu4 ren2 bu4 shu1
+過	guo5
+過淋	guo4 lin4
+過渡時期	guo4 du4 shi2 qi1
+過期	guo4 qi1
+逾期	yu2 qi1
+遁跡	dun4 ji4
+遁跡銷聲	dun4 ji4 xiao1 sheng1
+遠見卓識	yuan3 jian4 zhuo2 shi2
+遠播	yuan3 bo1
+遙遙無期	yao2 yao2 wu2 qi1
+遺行	yi2 xing2
+遺跡	yi2 ji4
+遺蹟	yi2 ji4
+還是	hai2 shi5
+邀擊	yao1 ji1
+邊框	bian1 kuang4
+部署	bu4 shu3
+都督	du1 du5
+郵政儲金	you2 zheng4 chu3 jin1
+采薇	cai3 wei1
+重播	chong2 bo1
+野薔薇	ye3 qiang2 wei1
+量體裁衣	liang4 ti3 cai2 yi1
+金蟬脫殼	jin1 chan2 tuo1 qiao4
+銀髮	yin2 fa4
+銀髮產業	yin2 fa4 chan3 ye4
+銀髮族	yin2 fa4 zu2
+銅模	tong2 mu2
+銜華佩實	xian2 hua2 pei4 shi2
+銷售一空	xiao1 shou4 yi1 kong1
+銷聲匿跡	xiao1 sheng1 ni4 ji4
+錯綜	cuo4 zong1
+錯綜複雜	cuo4 zong1 fu4 za2
+錫杖	xi1 zhang4
+錫伯族	xi1 bo2 zu2
+錫紙	xi1 zhi3
+錫婚	xi1 hun1
+錫箔	xi1 bo2
+錫器	xi1 qi4
+錫礦	xi1 kuang4
+錚	zheng4
+鍍錫鐵	du4 xi1 tie3
+鍾子期	zhong1 zi3 qi1
+鎖匙	suo3 shi2
+鏡框	jing4 kuang4
+鐵騎	tie3 qi2
+鑑識	jian4 shi2
+鑲嵌	xiang1 qian4
+鑲嵌畫	xiang1 qian4 hua4
+長處	chang2 chu5
+長噸	chang2 dun1
+長蟲	chang2 chong5
+門框	men2 kuang4
+門鈸	men2 bo2
+開播	kai1 bo1
+間不容髮	jian1 bu4 rong2 fa4
+關係企業	guan1 xi4 qi3 ye4
+防不勝防	fang2 bu4 sheng4 fang2
+防波堤	fang2 bo1 di1
+阿伐射線	a1 fa2 she4 xian4
+阿是穴	a1 shi4 xue2
+阿斯匹靈	a1 si1 pi3 ling2
+阻擊	zu3 ji1
+附載	fu4 zai3
+限期	xian4 qi1
+陡削	dou3 xue1
+除夕	chu2 xi1
+除息	chu2 xi1
+陳跡	chen2 ji4
+陸績	lu4 ji4
+陽萎	yang2 wei3
+隔扇	ge2 shan5
+隨風搖曳	sui2 feng1 yao2 ye4
+隱血	yin3 xue4
+隱括	yin3 kuo4
+雅馴	ya3 xun4
+雌伏	ci2 fu2
+雌性	ci2 xing4
+雌花	ci2 hua1
+雌威	ci2 wei1
+雌黃	ci2 huang2
+雌雄	ci2 xiong2
+雌雄同株	ci2 xiong2 tong2 zhu1
+雌雄同體	ci2 xiong2 tong2 ti3
+雌雄莫辨	ci2 xiong2 mo4 bian4
+雌雄異株	ci2 xiong2 yi4 zhu1
+雌雄異體	ci2 xiong2 yi4 ti3
+雌蕊	ci2 rui3
+雞皮鶴髮	ji1 pi2 he4 fa4
+雞血石	ji1 xue4 shi2
+雞肋	ji1 lei4
+離轍	li2 zhe2
+難得糊塗	nan2 de2 hu2 tu5
+雷打不動	lei2 da3 bu4 dong4
+雷射唱片	lei2 she4 chang4 pian1
+雷擊	lei2 ji1
+電擊	dian4 ji1
+電擊法	dian4 ji1 fa3
+零散	ling2 san5
+震懾	zhen4 she4
+霍地	huo4 de5
+露一手	lou4 yi1 shou3
+露頭角	lu4 tou2 jiao3
+靈便	ling2 bian5
+青春期	qing1 chun1 qi1
+靜寂	jing4 ji4
+非常時期	fei1 chang2 shi2 qi1
+鞅	yang4
+鞠躬	ju1 gong1
+鞠躬盡瘁	ju1 gong1 jin4 cui4
+順和	shun4 he5
+預產期	yu4 chan3 qi1
+預期	yu4 qi1
+頊	xu1
+領帶夾	ling3 dai4 jia1
+頭破血流	tou2 po4 xue4 liu2
+頭會箕斂	tou2 kuai4 ji1 lian3
+頭髮菜	tou2 fa5 cai4
+頭癬	tou2 xuan3
+頹靡不振	tui2 mi3 bu4 zhen4
+額頭	e2 tou2
+題署	ti2 shu3
+顧惜	gu4 xi1
+顫悠	chan4 you5
+顫巍巍	chan4 wei1 wei1
+風帆	feng1 fan1
+風行一時	feng1 xing2 yi1 shi2
+風雲突變	feng1 yun2 tu1 bian4
+風靡一時	feng1 mi3 yi1 shi2
+飛播	fei1 bo1
+飾非文過	shi4 fei1 wen2 guo4
+養生送死	yang3 sheng1 song4 si3
+養拙	yang3 zhuo1
+首播	shou3 bo1
+馬中錫	ma3 zhong1 xi1
+馬馬虎虎	ma3 ma3 hu3 hu3
+馴化	xun4 hua4
+馴良	xun4 liang2
+馴服	xun4 fu2
+馴鹿	xun4 lu4
+馴順	xun4 shun4
+馴養	xun4 yang3
+驃	biao1
+驃騎	piao4 qi2
+驚濤駭浪	jing1 tao1 hai4 lang4
+骨血	gu3 xue4
+骨碌碌	gu1 lu4 lu4
+骨頭硬	gu3 tou5 ying4
+體	ti1
+高山景行	gao1 shan1 jing3 xing2
+高血壓	gao1 xue4 ya1
+高處不勝寒	gao1 chu4 bu4 sheng4 han2
+髮夾	fa4 jia1
+髮油	fa4 you2
+髮妻	fa4 qi1
+髮乳	fa4 ru3
+髮姐	fa4 jie3
+髮型	fa4 xing2
+髮指	fa4 zhi3
+髮指眥裂	fa4 zhi3 zi4 lie4
+髮屋	fa4 wu1
+髮廊	fa4 lang2
+髮菜	fa4 cai4
+髮短心長	fa4 duan3 xin1 chang2
+髮絲	fa4 si1
+髮飾	fa4 shi4
+髮網	fa4 wang3
+髮際	fa4 ji4
+髮髻	fa4 ji4
+髮雕	fa4 diao1
+髮辮	fa4 bian4
+髮蠟	fa4 la4
+髮鬢	fa4 bin4
+鬍子拉碴	hu2 zi5 la1 cha1
+鬚髮	xu1 fa4
+鬢髮	bin4 fa4
+鬱血	yu4 xue4
+鬱鬱不樂	yu4 yu4 bu4 le4
+魔爪	mo2 zhao3
+魔怔	mo2 zheng5
+鮑叔牙	bao4 shu1 ya2
+鮮血	xian1 xue4
+鱗比	lin2 bi3
+鳥嘌呤	niao3 piao4 ling2
+鳴金擊鼓	ming2 jin1 ji1 gu3
+鶴髮童顏	he4 fa4 tong2 yan2
+鶴髮雞皮	he4 fa4 ji1 pi2
+麻	ma1
+黃柏	huang2 bo4
+黃萎病	huang2 wei3 bing4
+黃麴黴毒素	huang2 qu1 mei2 du2 su4
+黃癬	huang2 xuan3
+墨跡	mo4 ji4
+點播	dian3 bo1
+黨同伐異	dang3 tong2 fa2 yi4
+鼻息	bi2 xi1
+龍穴	long2 xue2
+龍柏	long2 bai3
+龍潭虎穴	long2 tan2 hu3 xue2
+仡佬族	ge1 lao3 zu2
+价	jie5
+侗	tong3
+俇	wang3
+俵	biao4
+傴僂	yu3 lv3
+儇薄	xuan1 bao2
+儱侗	long3 tong3
+儵	shu1
+匊	ju1
+匼匝	ke1 za1
+匽	yan4
+厒	qie4
+厜㕒	zhui1 wei1
+呔	dai1
+呔	tai3
+呿	qu4
+咁	gan4
+咺	xuan1
+咧咧	lie1 lie1
+哆	chi3
+咼	wai1
+哿	ke3
+唅	han2
+唪	beng3
+啑血	die2 xue4
+啁	zhao1
+啁哳	zhao1 zha1
+唲	wa1
+嗀	hu4
+嘌呤	piao4 ling2
+嘜	mai4
+噁	e4
+噦	yue3
+嚄	huo1
+囮子	e2 zi5
+囷	qun1
+坯子	pi1 zi5
+坯料	pi1 liao4
+埒	lie4
+墐	jin4
+姺	shen1
+媕	yan3
+嫚	man1
+嬈	rao3
+嫽	liao3
+孅	qian1
+屩	jue1
+嶭	nie4
+庉	tun2
+廑	qin2
+忒	tui1
+悁	yuan1
+愆期	qian1 qi1
+慊	qian3
+愬	se4
+慴	she4
+懰	liu3
+扢	qi4
+抆	wen3
+抌	dan3
+扻	zhi4
+扻	zhi4
+拶	za1
+挶	ju1
+捋虎鬚	luo1 hu3 xu1
+挲	sha1
+挲	sa1
+掂量	dian1 liang5
+捭闔縱橫	bai3 he2 zong4 heng2
+揲	die2
+摴	chu1
+摲	chan4
+摽	biao4
+撋	ruo2
+擖	ka1
+擖	ge1
+撾	wo1
+擢髮難數	zhuo2 fa4 nan2 shu3
+擿埴索塗	ti1 zhi2 suo3 tu2
+擷取	xie2 qu3
+擽	li4
+敧	qi1
+敪	duo1
+斿	liu2
+晇	xu4
+暍	ye1
+曇花一現	tan2 hua1 yi1 xian4
+朓	tiao3
+朾	cheng1
+杈子	cha5 zi5
+杬	wan2
+枒	ya1
+枒	ye1
+枒杈	ya1 cha4
+柈	ban4
+枻	xie4
+柣	zhi4
+栵	lie4
+栝	kuo4
+梜	jia1
+梲	zhuo1
+棳	zhuo1
+棯	shen3
+棽棽	chen1 chen1
+楎	hui1
+楅	bi1
+楅衡	bi1 heng2
+楗	jian3
+榼	ke1
+樗蒲	chu1 pu2
+槾	wan4
+檉柏	cheng1 bai3
+欬	ke2
+欸	ai1
+欻	xu1
+歎息	tan4 xi1
+歎惜	tan4 xi1
+歜	zan4
+殀	yao1
+殽	xiao2
+氰化物	qing2 hua4 wu4
+汛期	xun4 qi1
+汶	men2
+沕	mi4
+沓	da2
+洟	ti4
+洑	fu4
+浣衣	huan4 yi1
+浣花溪	huan4 hua1 xi1
+浣紗記	huan4 sha1 ji4
+浣熊	huan4 xiong2
+涒	yun1
+涒鄰	yun1 lin2
+溈	wei2
+渮	he2
+渢	feng1
+滉	huang4
+溰	yi2
+滃	weng1
+滸	xu3
+漷	huo3
+漎	song3
+潁考叔	ying3 kao3 shu1
+澣	huan4
+澠	mian3
+濊	wei4
+濊	huo4
+澮	hui4
+瀼	rang4
+熅	yun1
+熏	xun4
+熿	huang3
+牁	ke1
+牏	yu2
+犴	han1
+犵	ge1
+猲	xie4
+璉	lian3
+瓴甋	ling2 di4
+甯	ning4
+畷	zhui4
+疧	qi2
+痀僂	gou1 lou2
+痒	yang2
+瘈	zhi4
+瘈	chi4
+瘈瘲	chi4 zong4
+瘜	xi1
+癤	jie1
+癤子	jie1 zi5
+皽	zhao1
+眯	mi2
+眭	hui1
+睖	leng4
+矱	yue1
+矼	gang1
+矻	ku1
+砟	zuo4
+硍	ken3
+硍	xian4
+碴	cha1
+碴	zha3
+磈磊	wei3 lei3
+祲	jin4
+禫	dan4
+稙	zhi1
+穰	rang3
+窔	yao4
+窣	su1
+笮	zuo2
+筈	kuo4
+筴	jia1
+箘	qun1
+劄	zha1
+簁	shai1
+籔	shu3
+籧	ju3
+粢	ci1
+糌粑	zan1 ba5
+糝	shen1
+紟	jin4
+綈	ti4
+緶	pian2
+縳	juan4
+縳	juan4
+縹	piao1
+繙	fan2
+羰基	tang1 ji1
+翛	shu1
+翛然	shu1 ran2
+耵聹	ding1 ning2
+聒耳	guo1 er3
+聒聒叫	guo1 guo1 jiao4
+聒噪	guo1 zao4
+肸	xi1
+肸蠁	xi1 xiang3
+胺基酸	an4 ji1 suan1
+胯下之辱	kua4 xia4 zhi1 ru3
+舡	chuan2
+艨艟	meng2 chong1
+芎藭	xiong1 qiong2
+芫	yan2
+芣	fu2
+芨	ji1
+苫	shan4
+茳芏	jiang1 du4
+菹	ju4
+萆	pi4
+萆	bei1
+萆薢	bei1 xie4
+葖	tu1
+葑	feng4
+萴	ce4
+萹	bian1
+蓇	gu1
+蔊	han4
+蓫	chu4
+蕻	hong2
+藨	pao1
+蝤	you2
+蝤蛑	you2 mou2
+蝡	ru2
+蟄伏	zhe2 fu2
+蟄居	zhe2 ju1
+蠁	xiang3
+蠼螋	qu2 sou1
+袷	jie2
+襆	fu2
+覷	qu1
+訑	tuo2
+訢	xi1
+諝	xu1
+趵突泉詩	bao4 tu1 quan2 shi1
+跕	die1
+跐	ci1
+踔厲風發	chuo1 li4 feng1 fa1
+踸踔	chen3 chuo1
+蹓	liu1
+蹓躂	liu1 da5
+蹡	qiang4
+蹴鞠	cu4 ju1
+轀	yun1
+轑	lao2
+逴	chuo1
+遢	ta1
+鄩	xun2
+酈	li2
+酇	cuo2
+醊	zhui4
+醱	fa1
+鈇	fu3
+鉥	xu4
+銎	qiong2
+錈	juan3
+錡	yi3
+錼	na2
+鎞	bi1
+鎦	liu4
+鐔	xin2
+鐐銬	liao4 kao4
+闃寂	qu4 ji4
+巂	xi1
+雘	wo4
+雱	pang1
+霢	mai4
+靚麗	liang4 li4
+靬	qian2
+鞫	ju1
+顢頇	man1 han1
+駴	hai4
+驍騎	xiao1 qi2
+髂骨	qia4 gu3
+鬄	di4
+魆	xu1
+鮨	yi4
+鮆	ci3
+鯈	tiao2
+鶤雞	kun1 ji1
+鷖	yi4
+哱息	po4 xi1
+啉	lin4
+埡	ya1
+孖	ma1
+彠	yue1
+扽	den4
+桲	po5
+漨	beng4
+碡	zhou5
+磟	liu4
+穇	can3
+綄	wan3
+脦	te5
+荓	peng2
+蕹菜	weng4 cai4
+褉	xie4
+餷	zha5
+骱	jie4
+魟	hong2
+鮁	ba4
+鮟鱇	an1 kang1
+咤	zha1
+堾	chuan3
+吡	pi3
+餎	ge1
+拃	za1

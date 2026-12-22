@@ -1,0 +1,30 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 地球拼音·大陆 - Terra Pinyin Mainland Patch
+# 
+# 为地球拼音词库打补丁的中国大陆读音词库。
+# 读音提取自 https://github.com/g0v/moedict-data-csld/blob/master/中華語文大辭典全稿-20160620.csv
+# 
+# 本词表目的并非新增词汇，所以与最新版本的地球拼音 https://github.com/rime/rime-terra-pinyin
+# 词库取交集，得到4468行；然后去除地球拼音词库已经包含的读音，得2499行。
+# 
+# 一、不 等字不变调的处理方法使其也适合用于基于地球拼音的国语罗马字输入方案，
+# 如 https://github.com/fuzy112/rime-romatzyh 。
+# 
+# 根据大陆实际读音有若干修改，详见仓库README。
+# 如果用家发现更多问题欢迎来提 issue。
+# 仓库地址： https://github.com/mksinicus/rime-terra-pinyin-dalu-dict
+#
+# Author:
+#  - mksinicus <marcuszhonggh@foxmail.com>
+# 
+# License: MIT
+# 
+
+---
+name: terra_pinyin.dalu
+version: "2026-12-23"
+sort: by_weight
+use_preset_vocabulary: true
+...
