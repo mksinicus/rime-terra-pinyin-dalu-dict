@@ -11,7 +11,7 @@ release zip 只包含以下 4 个文件，且为扁平结构（包内不带目�
 
 流程：
 
-1. 版本号取自 `terra_pinyin.dalu.dict.partial.yaml` 头部的 `version`（`YYYY-MM-DD`）。
+1. 版本号取自 `terra_pinyin.dalu.dict.partial.yaml` 头部的 `version`（`YYYY.MM.DD`）。
 2. 运行 `nu build.nu` 生成 `out/terra_pinyin.dalu.dict.yaml`；产物头部会继承该版本号。
 3. 把这 4 个文件复制到临时目录，在该目录中打包，输出到仓库根目录：
 

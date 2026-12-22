@@ -24,7 +24,7 @@
 
 ---
 name: terra_pinyin.dalu
-version: "2026-12-23"
+version: "2026.12.23"
 sort: by_weight
 use_preset_vocabulary: true
 ...
