@@ -12,3 +12,6 @@ wheels/
 # etc
 ref/
 legacy/
+
+# Release packages
+*.zip
