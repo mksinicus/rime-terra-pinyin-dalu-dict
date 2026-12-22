@@ -1,5 +1,7 @@
 # 地球拼音·大陆 - Terra Pinyin Mainland Patch
 
+[English](README.en.md)
+
 为地球拼音词库打补丁的中国大陆读音词库，读音提取自《[中華語文大辭典](https://github.com/g0v/moedict-data-csld/blob/master/中華語文大辭典全稿-20160620.csv)》，基于实际情况有部分修改。
 
 本词表目的并非新增词汇，所以与最新版本的[地球拼音](https://github.com/rime/rime-terra-pinyin)词库取交集，得到4468行；然后去除地球拼音词库已经包含的读音，得2499行。使用方式为作为子词典导入：
@@ -28,7 +30,7 @@ import_tables:
 | 褪   | tùì      | tuì      |
 | 朊   | uǎn      | ruǎn     |
 
-收录于 <./parse_patch.nuon>， 构建脚本进行了批量修正。修正后，这三项皆被构建脚本顺利排除在最终产物之外。
+收录于 [parse_patch.nuon](parse_patch.nuon)， 构建脚本进行了批量修正。修正后，这三项皆被构建脚本顺利排除在最终产物之外。
 
 以下是目前为止发现的不符合大陆词典实际注音的：
 
@@ -36,4 +38,4 @@ import_tables:
 | --- | ------ | ------ |
 | 呱  | gua3   | gua1   |
 
-收录于 <./dalu_patch.nuon>，也在构建脚本进行批量修正。
+收录于 [dalu_patch.nuon](dalu_patch.nuon)，也在构建脚本进行批量修正。
