@@ -38,10 +38,17 @@ export def diff-dicts [target: Dict]: Dict -> Dict {
   | str join "\n" | tsv-to-dict
 }
 
+# 规范化拼音字符串：来源数据里的 IPA 字母转成普通字母，各类边界符转成空格
+def pinyin-sanitize []: list<string> -> list<string> {
+  str replace -a -r '[ɡɑɩʋ]' { match $in { 'ɡ' => 'g', 'ɑ' => 'a', 'ɩ' => 'i', 'ʋ' => 'v' } }
+  | str replace -a -r "[‘’–—‐‑‒―'-]" ' '
+}
+
 # 用pypinyin转换拼音格式
 def py-convert-pinyin []: Dict -> Dict {
   merge (
-    $in | get pinyin | to json
+    $in | get pinyin | pinyin-sanitize
+    | to json
     | ^uv run pinyin_convert.py
     | from json | wrap pinyin
   )
